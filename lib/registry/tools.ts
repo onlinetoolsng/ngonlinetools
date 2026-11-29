@@ -1784,6 +1784,18 @@ export const DRAFT_TOOLS: Tool[] = [
     requiresApi: false,
     launchDate: '2026-11-27',
   },
+  {
+    slug: 'nigeria-agricultural-loan-finder',
+    category: 'agriculture',
+    schema: 'checker',
+    featured: false,
+    countries: ['nigeria'],
+    relatedTools: ['farm-loan-repayment-calculator', 'poultry-farm-startup-break-even-calculator'],
+    relatedArticles: [],
+    hasCountryVariants: false,
+    requiresApi: false,
+    launchDate: '2026-11-27',
+  },
 ]
 
 // ─── Utility Functions ─────────────────────────────────────────────────────────
