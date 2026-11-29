@@ -1832,6 +1832,18 @@ export const DRAFT_TOOLS: Tool[] = [
     requiresApi: false,
     launchDate: '2026-11-27',
   },
+  {
+    slug: 'nigeria-intercity-transport-fare-estimator',
+    category: 'everyday',
+    schema: 'estimator',
+    featured: false,
+    countries: ['nigeria'],
+    relatedTools: ['nigeria-trip-fuel-cost-calculator', 'nigeria-car-fuel-consumption-by-model', 'fuel-price-litres-calculator'],
+    relatedArticles: [],
+    hasCountryVariants: false,
+    requiresApi: false,
+    launchDate: '2026-11-27',
+  },
 ]
 
 // ─── Utility Functions ─────────────────────────────────────────────────────────
