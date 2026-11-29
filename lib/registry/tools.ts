@@ -1760,6 +1760,18 @@ export const DRAFT_TOOLS: Tool[] = [
     requiresApi: false,
     launchDate: '2026-11-27',
   },
+  {
+    slug: 'ghana-nhis-renewal-fee-calculator',
+    category: 'health',
+    schema: 'calculator',
+    featured: false,
+    countries: ['ghana'],
+    relatedTools: ['hospital-bill-cost-estimator', 'ghana-ssnit-contribution-pension-calculator'],
+    relatedArticles: [],
+    hasCountryVariants: false,
+    requiresApi: false,
+    launchDate: '2026-11-27',
+  },
 ]
 
 // ─── Utility Functions ─────────────────────────────────────────────────────────

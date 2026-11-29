@@ -601,6 +601,10 @@ async function loadToolComponent(toolSlug: string): Promise<ComponentType<{ loca
         const { default: VatRegistrationThresholdChecker } = await import('@/components/tools/VatRegistrationThresholdChecker')
         return VatRegistrationThresholdChecker
       }
+      case 'ghana-nhis-renewal-fee-calculator': {
+        const { default: GhanaNhisRenewalFeeCalculator } = await import('@/components/tools/GhanaNhisRenewalFeeCalculator')
+        return GhanaNhisRenewalFeeCalculator
+      }
       case 'nigeria-cgpa-degree-class-checker': {
         const { default: NigeriaCgpaDegreeClassChecker } = await import('@/components/tools/NigeriaCgpaDegreeClassChecker')
         return NigeriaCgpaDegreeClassChecker
