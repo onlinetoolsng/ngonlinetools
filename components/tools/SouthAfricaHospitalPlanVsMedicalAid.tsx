@@ -57,6 +57,7 @@ export default function SouthAfricaHospitalPlanVsMedicalAid({ locale }: { locale
   return (
     <div className="w-full max-w-3xl mx-auto space-y-6">
       <Card title="Your expected year">
+        <p className="text-xs text-gray-500">The numbers shown are examples only. Replace them with your own quotes and expected costs.</p>
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
           <Field id="hp-gp" label="GP visits a year" value={gpVisits} onChange={setGpVisits} />
           <Field id="hp-gpc" label="Cost per visit (R)" value={gpCost} onChange={setGpCost} step="50" />

@@ -35,12 +35,12 @@ export default function GhanaNhisRenewalFeeCalculator({ locale }: { locale: stri
   const r = useMemo(() => {
     const prem = toNum(premium);
     const f = toNum(fee);
-    let payPrem = 0, payFee = 0, free = 0, total = 0;
+    let payPrem = 0, payFee = 0, total = 0;
     members.forEach((m) => {
       const n = Math.floor(toNum(m.count));
       total += n;
       if (m.premium) payPrem += n;
-      if (m.fee) payFee += n; else free += n;
+      if (m.fee) payFee += n;
     });
     const feeEach = multi ? f * (1 - Math.min(100, toNum(discount)) / 100) : f;
     const years = multi ? 4 : 1;

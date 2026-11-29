@@ -93,8 +93,8 @@ export default function NigeriaDiscoTariffBandLookup({ locale }: { locale: strin
           </tbody>
         </table>
         <Note>
-          Minimum hours follow NERC's service-based tariff. Band A is about ₦209.50 per kWh nationally; Bands B to E are frozen at each
-          DisCo's own rates, so they differ between DisCos. The defaults here are indicative. Check your DisCo's tariff notice or your vending
+          Minimum hours follow the NERC service-based tariff. Band A is about ₦209.50 per kWh nationally; Bands B to E are frozen at each
+          DisCo&apos;s own rates, so they differ between DisCos. The defaults here are indicative. Check your DisCo&apos;s tariff notice or your vending
           receipt, and raise band disputes with your DisCo or the NERC office in your state.
         </Note>
       </Card>

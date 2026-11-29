@@ -1622,7 +1622,7 @@ export const DRAFT_TOOLS: Tool[] = [
     schema: 'calculator',
     featured: false,
     countries: ['nigeria'],
-    relatedTools: ['nigeria-paye-tax-calculator'],
+    relatedTools: ['mortgage-nhf-affordability-calculator', 'nigeria-paye-tax-calculator'],
     relatedArticles: [],
     hasCountryVariants: false,
     requiresApi: false,

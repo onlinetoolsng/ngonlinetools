@@ -63,11 +63,14 @@ export default function AfricaTimeZoneConverter({ locale }: { locale: string }) 
   const [now, setNow] = useState<Date | null>(null);
 
   useEffect(() => {
-    const d = new Date();
-    setNow(d);
-    setDate(new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10));
+    // Set after mount (and asynchronously) to avoid a server/client hydration mismatch.
+    const init = setTimeout(() => {
+      const d = new Date();
+      setNow(d);
+      setDate(new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10));
+    }, 0);
     const t = setInterval(() => setNow(new Date()), 30000);
-    return () => clearInterval(t);
+    return () => { clearTimeout(init); clearInterval(t); };
   }, []);
 
   const utc = useMemo(() => (date ? localToUtc(from, date, time) : null), [from, date, time]);
