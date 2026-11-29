@@ -78,6 +78,7 @@ export const TOOL_ICON_MAP: Record<string, string> = {
   'nigeria-passport-renewal-fee-calculator': '🛂',
   'nigeria-grasscutter-farming-calculator': '🐀',
   'nigeria-fgn-savings-bond-calculator': '🏦',
+  'ghana-cocoa-farming-profit-calculator': '🍫',
   'ghana-nhis-renewal-fee-calculator': '🇬🇭',
   'vat-registration-threshold-checker': '🧾',
   'nigeria-drivers-licence-renewal-calculator': '🪪',

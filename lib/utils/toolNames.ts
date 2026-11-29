@@ -59,6 +59,7 @@ export const TOOL_NAMES: Record<string, { en: string; ar: string }> = {
   'nigeria-passport-renewal-fee-calculator': { en: 'Nigeria Passport Fee & Timeline Calculator', ar: '' },
   'nigeria-grasscutter-farming-calculator': { en: 'Grasscutter Farming Startup & Profit Calculator', ar: '' },
   'nigeria-fgn-savings-bond-calculator': { en: 'FGN Savings Bond Calculator', ar: '' },
+  'ghana-cocoa-farming-profit-calculator': { en: 'Cocoa Farming Profit Calculator', ar: '' },
   'ghana-nhis-renewal-fee-calculator': { en: 'Ghana NHIS Renewal Cost Calculator', ar: '' },
   'vat-registration-threshold-checker': { en: 'VAT Registration Threshold Checker', ar: '' },
   'nigeria-drivers-licence-renewal-calculator': { en: "Driver's Licence Fee Calculator", ar: '' },

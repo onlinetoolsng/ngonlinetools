@@ -1772,6 +1772,18 @@ export const DRAFT_TOOLS: Tool[] = [
     requiresApi: false,
     launchDate: '2026-11-27',
   },
+  {
+    slug: 'ghana-cocoa-farming-profit-calculator',
+    category: 'agriculture',
+    schema: 'calculator',
+    featured: false,
+    countries: ['ghana'],
+    relatedTools: ['farm-input-fertilizer-cost-calculator', 'nigeria-crop-yield-estimator'],
+    relatedArticles: [],
+    hasCountryVariants: false,
+    requiresApi: false,
+    launchDate: '2026-11-27',
+  },
 ]
 
 // ─── Utility Functions ─────────────────────────────────────────────────────────
