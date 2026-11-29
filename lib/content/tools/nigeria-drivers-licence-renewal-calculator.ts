@@ -24,7 +24,7 @@ These are licence fees only. Driving school tuition for a first licence is separ
 
 ## 3 or 5 years?
 
-The 5-year licence is cheaper per year: ₦4,200 a year for a car against ₦5,000 on the 3-year licence. Two 3-year renewals cost ₦30,000 against ₦21,000 for one 5-year licence over the same ten years' equivalent, so choose 5 years unless you expect to stop driving.
+The 5-year licence is cheaper per year: ₦4,200 a year for a car against ₦5,000 a year on the 3-year licence. Over five years that is a saving of about ₦4,000, so choose 5 years unless you expect to stop driving or to move abroad.
 
 ## The process
 

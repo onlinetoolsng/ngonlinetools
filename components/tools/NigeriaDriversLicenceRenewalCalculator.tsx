@@ -50,7 +50,7 @@ export default function NigeriaDriversLicenceRenewalCalculator({ locale }: { loc
           <Stat label="Licence fee" value={fmt(r.fee)} tone="good" />
           <Stat label="Total with other costs" value={fmt(r.total)} />
           <Stat label="Cost per year of validity" value={fmt(r.perYear)} />
-          <Stat label="5-year saving vs two 3-year renewals" value={fmt(Math.max(0, r.saving5))} />
+          <Stat label="Saving over 5 years vs the 3-year rate" value={fmt(Math.max(0, r.saving5))} />
         </div>
         <ul className="list-disc pl-5 space-y-1 text-sm text-gray-700">
           <li>Apply and pay on the official FRSC driver&apos;s licence portal, using the payment reference it generates.</li>
