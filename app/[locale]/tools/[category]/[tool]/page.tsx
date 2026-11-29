@@ -613,6 +613,10 @@ async function loadToolComponent(toolSlug: string): Promise<ComponentType<{ loca
         const { default: NigeriaAgriculturalLoanFinder } = await import('@/components/tools/NigeriaAgriculturalLoanFinder')
         return NigeriaAgriculturalLoanFinder
       }
+      case 'ghana-land-purchase-cost-breakdown': {
+        const { default: GhanaLandPurchaseCostBreakdown } = await import('@/components/tools/GhanaLandPurchaseCostBreakdown')
+        return GhanaLandPurchaseCostBreakdown
+      }
       case 'nigeria-cgpa-degree-class-checker': {
         const { default: NigeriaCgpaDegreeClassChecker } = await import('@/components/tools/NigeriaCgpaDegreeClassChecker')
         return NigeriaCgpaDegreeClassChecker

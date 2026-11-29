@@ -1796,6 +1796,18 @@ export const DRAFT_TOOLS: Tool[] = [
     requiresApi: false,
     launchDate: '2026-11-27',
   },
+  {
+    slug: 'ghana-land-purchase-cost-breakdown',
+    category: 'real-estate',
+    schema: 'calculator',
+    featured: false,
+    countries: ['ghana'],
+    relatedTools: ['ghana-land-size-converter', 'ghana-business-registration-cost-calculator'],
+    relatedArticles: [],
+    hasCountryVariants: false,
+    requiresApi: false,
+    launchDate: '2026-11-27',
+  },
 ]
 
 // ─── Utility Functions ─────────────────────────────────────────────────────────

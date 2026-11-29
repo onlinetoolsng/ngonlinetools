@@ -10,6 +10,7 @@ import nigeriaCgpaDegreeClassChecker from './nigeria-cgpa-degree-class-checker'
 import nigeriaPassportRenewalFeeCalculator from './nigeria-passport-renewal-fee-calculator'
 import nigeriaGrasscutterFarmingCalculator from './nigeria-grasscutter-farming-calculator'
 import nigeriaFgnSavingsBondCalculator from './nigeria-fgn-savings-bond-calculator'
+import ghanaLandPurchaseCostBreakdown from './ghana-land-purchase-cost-breakdown'
 import nigeriaAgriculturalLoanFinder from './nigeria-agricultural-loan-finder'
 import ghanaCocoaFarmingProfitCalculator from './ghana-cocoa-farming-profit-calculator'
 import ghanaNhisRenewalFeeCalculator from './ghana-nhis-renewal-fee-calculator'
@@ -63,6 +64,7 @@ export const CODE_TOOL_CONTENT: Record<string, ToolContent> = {
   'nigeria-passport-renewal-fee-calculator': nigeriaPassportRenewalFeeCalculator,
   'nigeria-grasscutter-farming-calculator': nigeriaGrasscutterFarmingCalculator,
   'nigeria-fgn-savings-bond-calculator': nigeriaFgnSavingsBondCalculator,
+  'ghana-land-purchase-cost-breakdown': ghanaLandPurchaseCostBreakdown,
   'nigeria-agricultural-loan-finder': nigeriaAgriculturalLoanFinder,
   'ghana-cocoa-farming-profit-calculator': ghanaCocoaFarmingProfitCalculator,
   'ghana-nhis-renewal-fee-calculator': ghanaNhisRenewalFeeCalculator,
