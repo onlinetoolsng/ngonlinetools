@@ -1748,6 +1748,18 @@ export const DRAFT_TOOLS: Tool[] = [
     requiresApi: false,
     launchDate: '2026-11-27',
   },
+  {
+    slug: 'vat-registration-threshold-checker',
+    category: 'tax',
+    schema: 'checker',
+    featured: false,
+    countries: ['nigeria', 'ghana', 'kenya'],
+    relatedTools: ['vat-calculator', 'nigeria-development-levy-calculator'],
+    relatedArticles: [],
+    hasCountryVariants: false,
+    requiresApi: false,
+    launchDate: '2026-11-27',
+  },
 ]
 
 // ─── Utility Functions ─────────────────────────────────────────────────────────

@@ -597,6 +597,10 @@ async function loadToolComponent(toolSlug: string): Promise<ComponentType<{ loca
         const { default: NigeriaDriversLicenceRenewalCalculator } = await import('@/components/tools/NigeriaDriversLicenceRenewalCalculator')
         return NigeriaDriversLicenceRenewalCalculator
       }
+      case 'vat-registration-threshold-checker': {
+        const { default: VatRegistrationThresholdChecker } = await import('@/components/tools/VatRegistrationThresholdChecker')
+        return VatRegistrationThresholdChecker
+      }
       case 'nigeria-cgpa-degree-class-checker': {
         const { default: NigeriaCgpaDegreeClassChecker } = await import('@/components/tools/NigeriaCgpaDegreeClassChecker')
         return NigeriaCgpaDegreeClassChecker
