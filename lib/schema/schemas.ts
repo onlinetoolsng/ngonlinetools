@@ -9,6 +9,8 @@ export function generateToolSchema({
   category,
   locale,
   lastReviewed,
+  keywords,
+  citations,
 }: {
   title: string
   description: string
@@ -16,6 +18,8 @@ export function generateToolSchema({
   category: string
   locale: string
   lastReviewed?: string | null
+  keywords?: string[]
+  citations?: { name: string; url: string }[]
 }) {
   return {
     '@context': 'https://schema.org',
@@ -35,7 +39,11 @@ export function generateToolSchema({
           jobTitle: 'Chartered Accountant (ICAN)',
           url: 'https://www.toolbase.com.ng/about#henry-agwu',
         },
-        ...(lastReviewed ? { lastReviewed: lastReviewed.slice(0, 10) } : {}),
+        ...(lastReviewed ? { lastReviewed: lastReviewed.slice(0, 10), dateModified: lastReviewed.slice(0, 10) } : {}),
+        ...(keywords && keywords.length ? { keywords: keywords.join(', ') } : {}),
+        ...(citations && citations.length
+          ? { citation: citations.map((c) => ({ '@type': 'CreativeWork', name: c.name, url: c.url })) }
+          : {}),
       },
       {
         '@type': 'SoftwareApplication',
@@ -44,6 +52,8 @@ export function generateToolSchema({
         description,
         applicationCategory: 'UtilitiesApplication',
         operatingSystem: 'Web',
+        isAccessibleForFree: true,
+        ...(keywords && keywords.length ? { keywords: keywords.join(', ') } : {}),
         offers: {
           '@type': 'Offer',
           price: '0',
@@ -104,6 +114,8 @@ export function generateArticleSchema({
   imageUrl,
   wordCount,
   authorName = 'ToolBase Editorial Team',
+  keywords,
+  citations,
 }: {
   title: string
   description: string
@@ -113,6 +125,8 @@ export function generateArticleSchema({
   imageUrl: string
   wordCount?: number
   authorName?: string
+  keywords?: string[]
+  citations?: { name: string; url: string }[]
 }) {
   return {
     '@context': 'https://schema.org',
@@ -123,6 +137,10 @@ export function generateArticleSchema({
     datePublished,
     dateModified,
     ...(wordCount ? { wordCount } : {}),
+    ...(keywords && keywords.length ? { keywords: keywords.join(', ') } : {}),
+    ...(citations && citations.length
+      ? { citation: citations.map((c) => ({ '@type': 'CreativeWork', name: c.name, url: c.url })) }
+      : {}),
     // Written by the editorial team; every article is reviewed by Henry Agwu (ICAN).
     author: {
       '@type': 'Organization',

@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Development Levy Calculator Nigeria 2026: 4% on Assessable Profits',
+  title: "Development Levy Calculator Nigeria: 4% of Profits",
   description:
     'Check whether your company pays the 4% development levy under the Nigeria Tax Act 2025, test the small-company exemption and calculate the amount due.',
   meta_description:
@@ -33,7 +33,36 @@ A resident company with turnover of ₦250 million, fixed assets of ₦120 milli
 
 ## The levy is separate
 
-The development levy is in addition to company income tax. Use a tax adviser to confirm the small-company test, the assessable-profit adjustments and filing deadlines.`,
+The development levy is in addition to company income tax. Use a tax adviser to confirm the small-company test, the assessable-profit adjustments and filing deadlines.
+
+## Common mistakes with the development levy
+
+- **Treating it as company income tax.** It is a separate 4% charge on assessable profits.
+- **Using taxable profit as the base.** Assessable profits are before tax depreciation and trading losses, so the base can be higher.
+- **Assuming exemption without testing both limits.** A small company needs turnover up to ₦100 million and fixed assets up to ₦250 million.
+
+## Worked example
+
+A resident company with ₦250 million turnover and ₦60 million of assessable profits pays 4% of ₦60,000,000, which is ₦2,400,000.`,
+  keywords: [
+    "development levy Nigeria",
+    "development levy 4%",
+    "Nigeria Tax Act development levy",
+    "tertiary education tax replaced",
+    "small company exemption Nigeria",
+    "assessable profits",
+    "development levy calculator",
+    "₦100 million small company",
+  ],
+  key_takeaways: [
+    "The development levy is 4% of assessable profits for companies other than small and non-resident companies.",
+    "A small company has turnover up to ₦100 million and fixed assets up to ₦250 million.",
+    "It replaced the Tertiary Education Tax, IT levy, NASENI levy and Police Trust Fund levy.",
+  ],
+  methodology: "The tool tests the small-company limits, then multiplies assessable profits by 4%. Assessable profits are before tax depreciation and trading losses, so check the adjustments with an adviser.",
+  sources: [
+    { label: "Nigeria Tax Act 2025 (gazetted text)", url: "https://www.lirs.gov.ng/assets/docs/Gazette%20-%20NIGERIA%20TAX%20ACT,%202025.pdf" },
+  ],
   faq: [
     {
       q: 'What is the development levy in Nigeria?',

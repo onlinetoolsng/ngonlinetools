@@ -2,7 +2,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Truck & Haulage Trip Cost Calculator Nigeria: Cost per Trip and per Tonne',
+  title: "Truck Trip Cost Calculator Nigeria: Cost per Tonne",
   description:
     'Work out the cost and profit of a haulage trip: fuel, driver pay, tolls, maintenance and other costs, with cost per tonne and per km.',
   meta_description:
@@ -29,7 +29,42 @@ A paid return load spreads the same costs over two incomes, so enter its income 
 
 ## What it leaves out
 
-Truck purchase or finance, insurance, depreciation, tax and delays. Add a buffer for those.`,
+Truck purchase or finance, insurance, depreciation, tax and delays. Add a buffer for those.
+
+## Common mistakes with haulage costs
+
+- **Counting only one way.** A truck usually has to return, so fuel and maintenance apply to the round trip.
+- **Ignoring wear and tear.** Tyres, servicing and repairs belong in the cost per km.
+- **Quoting a rate without a margin.** Check that freight covers cost plus a margin you can live with.
+
+## Use the cost per tonne
+
+Compare your cost per tonne with what customers pay per tonne on the route. If the market rate is below your cost, look at fuel economy or return loads before you accept the job.
+
+## Quick reference formulas
+
+- **Round-trip distance** = one-way distance × 2
+- **Fuel litres** = round-trip distance ÷ km per litre
+- **Cost per km** = total trip cost ÷ round-trip distance
+- **Cost per tonne** = total trip cost ÷ tonnes carried
+- **Profit** = freight − total trip cost`,
+  keywords: [
+    "truck trip cost calculator",
+    "haulage cost per trip Nigeria",
+    "cost per tonne trucking",
+    "truck fuel cost per trip",
+    "logistics cost calculator Nigeria",
+    "freight rate calculator",
+    "truck profit per trip",
+    "diesel cost per trip",
+  ],
+  key_takeaways: [
+    "Trip cost = fuel + driver pay + tolls and levies + maintenance + other costs.",
+    "Fuel = round-trip distance ÷ km per litre × diesel price.",
+    "Compare cost per tonne with what customers pay.",
+  ],
+  methodology: "The calculator adds fuel, crew, tolls, per-km maintenance and other costs for a round trip, then divides by tonnes and distance. It excludes truck finance, depreciation, insurance and tax.",
+  sources: [],
   faq: [
     {
       q: 'How do I calculate the cost of a truck trip?',

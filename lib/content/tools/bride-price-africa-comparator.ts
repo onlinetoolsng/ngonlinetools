@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Bride Price in Africa: Lobola, Dowry, Ruracio & Mahari Compared',
+  title: "Lobola, Dowry, Ruracio & Mahari: Bride Price Compared",
   description:
     'Learn how lobola, ruracio, mahari, bride price and dowry differ, then convert a cattle-and-cash budget between naira, cedis, shillings, rand and dollars.',
   meta_description:
@@ -32,7 +32,36 @@ If you are planning a wedding across borders, use the converter to see a budget 
 
 ## A note on amounts
 
-The tool does not say what bride price should be. Amounts are agreed between the families, differ widely, and are not a norm.`,
+The tool does not say what bride price should be. Amounts are agreed between the families, differ widely, and are not a norm.
+
+## Common mistakes with bride price terms
+
+- **Treating dowry and bride price as the same.** In the strict sense they flow in opposite directions.
+- **Assuming one meaning of mahari.** In Swahili-speaking communities it can mean the Islamic mahr paid to the bride.
+- **Comparing cattle counts across countries.** Cattle prices differ, so convert the whole budget into one currency first.
+
+## Cross-border weddings
+
+When the families live in different countries, agree the currency and the exchange rate date in advance, and allow for transfer fees on top of the mid-market rate.`,
+  keywords: [
+    "lobola vs dowry",
+    "difference between lobola and dowry",
+    "bride price countries Africa",
+    "ruracio meaning",
+    "mahari meaning",
+    "bride price terms",
+    "lobola budget conversion",
+    "dowry in Africa",
+  ],
+  key_takeaways: [
+    "Bride price flows from the groom's family to the bride's family; strict dowry flows the other way.",
+    "Lobola (Southern Africa), ruracio (Kikuyu) and mahari (Swahili) are local terms for bride wealth.",
+    "The converter turns a cattle-and-cash budget into other currencies at mid-market rates.",
+  ],
+  methodology: "Term descriptions summarise common usage and give no typical amounts. The budget is cattle × price plus cash, converted with mid-market rates from the free ExchangeRate-API.",
+  sources: [
+    { label: "ExchangeRate-API (mid-market rates)", url: "https://www.exchangerate-api.com" },
+  ],
   faq: [
     {
       q: 'What is the difference between lobola and dowry?',

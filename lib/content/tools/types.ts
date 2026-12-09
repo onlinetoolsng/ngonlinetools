@@ -21,6 +21,14 @@ export type ToolContentFields = {
   source_url?: string
   image_url?: string
   image_alt?: string
+  /** Target search phrases. keywords[0] is the primary keyword; the rest are secondary and long-tail. */
+  keywords?: string[]
+  /** 2 to 4 short, accurate, answer-first bullets shown above the article. */
+  key_takeaways?: string[]
+  /** One or two plain sentences on how the figures are calculated and what is assumed. */
+  methodology?: string
+  /** Authoritative sources the figures come from. Official bodies first. */
+  sources?: { label: string; url: string }[]
 }
 
 /**

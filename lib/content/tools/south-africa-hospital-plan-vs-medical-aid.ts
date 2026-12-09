@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Hospital Plan vs Medical Aid South Africa: Cost Comparison Calculator',
+  title: "Hospital Plan vs Medical Aid: South Africa Comparison",
   description:
     'Compare a hospital plan with a medical aid using your own quotes: premiums, day-to-day costs, co-payments and the cost of a hospital stay, side by side for the year.',
   meta_description:
@@ -28,7 +28,37 @@ Medical scheme members can claim a monthly medical tax credit. The calculator le
 
 ## What to check beyond price
 
-Waiting periods, pre-existing condition rules, exclusions, network hospitals, specialist cover rates and annual limits can matter more than the premium. Read the policy documents and ask a broker or the provider.`,
+Waiting periods, pre-existing condition rules, exclusions, network hospitals, specialist cover rates and annual limits can matter more than the premium. Read the policy documents and ask a broker or the provider.
+
+## Common mistakes when comparing plans
+
+- **Comparing premiums only.** A cheap hospital plan can leave you paying for GP visits, medicine and any shortfall.
+- **Ignoring waiting periods and exclusions.** Pre-existing conditions are often excluded or delayed.
+- **Forgetting the tax credit.** Medical scheme members can claim a monthly medical tax credit that lowers the real cost.
+
+## Run a bad-year scenario
+
+Look at the "total in a year with one stay" row. If you could not afford that amount, the cheaper plan may carry more risk than it seems.`,
+  keywords: [
+    "hospital plan vs medical aid",
+    "hospital plan or medical aid South Africa",
+    "prescribed minimum benefits",
+    "gap cover",
+    "medical aid cost comparison",
+    "hospital plan cost",
+    "FNB hospital plan",
+    "Standard Bank hospital plan",
+  ],
+  key_takeaways: [
+    "A medical aid is a regulated scheme that must cover prescribed minimum benefits; a hospital plan is an insurance product without that guarantee.",
+    "The tool adds premiums to the costs you pay yourself, for an average year and a year with a hospital stay.",
+    "All premiums and benefits are your inputs from real quotes.",
+  ],
+  methodology: "Annual cost = premiums (less any medical tax credit) + day-to-day costs above the benefit + expected hospital cost to you. Premiums and benefits are inputs, not market data.",
+  sources: [
+    { label: "Council for Medical Schemes", url: "https://www.medicalschemes.co.za" },
+    { label: "South African Revenue Service (SARS)", url: "https://www.sars.gov.za" },
+  ],
   faq: [
     {
       q: 'What is the difference between a hospital plan and a medical aid?',

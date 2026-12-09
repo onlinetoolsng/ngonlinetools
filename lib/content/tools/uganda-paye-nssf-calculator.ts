@@ -4,7 +4,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Uganda PAYE Calculator 2026: New Rates from July, Plus NSSF and Net Pay',
+  title: "Uganda PAYE Calculator 2026: New Rates & NSSF",
   description:
     'Calculate Uganda PAYE under the new rates effective 1 July 2026, NSSF at 5% and net pay, and see how much less tax you pay than before the change.',
   meta_description:
@@ -38,7 +38,38 @@ The employee contributes **5% of gross pay** and the employer adds **10%**. NSSF
 
 ## Other points
 
-Local service tax is charged by local councils at amounts set by the council. Non-residents are taxed on different bands. Employers who used the old rates for July and August may need to recalculate and amend their URA returns.`,
+Local service tax is charged by local councils at amounts set by the council. Non-residents are taxed on different bands. Employers who used the old rates for July and August may need to recalculate and amend their URA returns.
+
+## Common mistakes with Uganda PAYE
+
+- **Using the old bands.** The threshold rose to UGX 335,000 on 1 July 2026, so older calculators overstate tax.
+- **Taking NSSF off before tax.** NSSF does not reduce the pay on which PAYE is calculated.
+- **Forgetting local service tax.** Councils charge it separately, and you can enter it in the tool.
+
+## Worked example
+
+On UGX 2,000,000 a month, PAYE is UGX 488,250, NSSF (employee) is UGX 100,000, and net pay is UGX 1,411,750 before local service tax.`,
+  keywords: [
+    "Uganda PAYE calculator",
+    "Uganda PAYE rates 2026",
+    "Uganda tax-free threshold 335,000",
+    "Uganda NSSF 5%",
+    "Uganda net pay calculator",
+    "URA PAYE bands",
+    "Income Tax Amendment Act 2026",
+    "Uganda salary tax",
+  ],
+  key_takeaways: [
+    "From 1 July 2026, monthly pay up to UGX 335,000 is exempt, then 20% to 410,000, 25% to 485,000, 30% to 10 million and 40% above.",
+    "NSSF is 5% from the employee and 10% from the employer, and does not reduce PAYE.",
+    "On UGX 2,000,000 a month, PAYE is UGX 488,250.",
+  ],
+  methodology: "PAYE is applied to monthly gross pay through the bands effective 1 July 2026, with the old bands shown for comparison. The bands are consistent with PwC's stated monthly saving of UGX 10,000 to 13,750.",
+  sources: [
+    { label: "PwC Worldwide Tax Summaries: Uganda significant developments", url: "https://taxsummaries.pwc.com/uganda/individual/significant-developments" },
+    { label: "Uganda Revenue Authority (URA)", url: "https://www.ura.go.ug" },
+    { label: "NSSF Uganda", url: "https://www.nssfug.org" },
+  ],
   faq: [
     {
       q: 'What are the PAYE rates in Uganda in 2026?',

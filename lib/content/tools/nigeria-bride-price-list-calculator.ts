@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Nigerian Bride Price List: Igbo, Yoruba & Hausa Items and Budget Calculator',
+  title: "Nigerian Bride Price List: Igbo, Yoruba & Hausa",
   description:
     'Start from a typical Igbo, Yoruba or Hausa bride price list, add your own items and prices, and see the total. Copy the list to share with family.',
   meta_description:
@@ -30,7 +30,34 @@ Choose a tradition, then enter the quantity and the price you expect for each it
 
 ## Remember
 
-No prices are pre-filled, because amounts differ widely between families. The final list is settled by the elders of both families, so treat this as a planning aid.`,
+No prices are pre-filled, because amounts differ widely between families. The final list is settled by the elders of both families, so treat this as a planning aid.
+
+## Common mistakes when planning a bride price list
+
+- **Treating a template as the final list.** Families and communities differ, so the elders on both sides decide.
+- **Leaving out small items.** Drinks, kola, wrappers and gifts for relatives add up quickly.
+- **Not agreeing quantities in advance.** Write down quantities and unit prices so both sides read the list the same way.
+
+## Sharing the list
+
+Use the copy button to send the items and total to relatives on WhatsApp or email, so everyone sees the same numbers.`,
+  keywords: [
+    "bride price list Nigeria",
+    "Igbo bride price list",
+    "Yoruba engagement list",
+    "Hausa sadaki and lefe",
+    "Nigerian traditional marriage list",
+    "bridal list",
+    "bride price budget",
+    "igba nkwu list",
+  ],
+  key_takeaways: [
+    "Starting lists are provided for Igbo, Yoruba and Hausa traditions, and you can add or remove items.",
+    "No prices are pre-filled: enter the quantity and price you expect for each item.",
+    "Final lists are agreed by the elders of both families.",
+  ],
+  methodology: "The starting lists reflect items commonly requested in each tradition. The total is the sum of quantity × unit price that you enter, so it reflects your own quotes.",
+  sources: [],
   faq: [
     {
       q: 'What is on an Igbo bride price list?',

@@ -83,6 +83,11 @@ export type ToolTranslation = {
   reviewer_name: string | null
   /** Primary authoritative source (FIRS, CAC, SARS, PenCom, etc). */
   source_url: string | null
+  /** Code-based content only (lib/content/tools): target keywords, keywords[0] is primary. */
+  keywords?: string[]
+  key_takeaways?: string[]
+  methodology?: string | null
+  sources?: { label: string; url: string }[]
 }
 
 // ─── Article queries ──────────────────────────────────────────────────────────

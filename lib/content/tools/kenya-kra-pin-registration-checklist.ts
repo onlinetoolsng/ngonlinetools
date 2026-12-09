@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'KRA PIN Registration Checklist: Documents & Steps on iTax (2026)',
+  title: "KRA PIN Registration: Documents & iTax Steps",
   description:
     'Pick your applicant type to see the documents you need for a KRA PIN, tick them off, and follow the iTax steps to get your PIN certificate.',
   meta_description:
@@ -11,7 +11,9 @@ const content: ToolContent = {
   article_title: 'How to Get a KRA PIN in Kenya: Requirements and Steps',
   last_updated: '2026-11-27',
   source_url: 'https://www.kra.go.ke/en/individual/individual-pin-registration/learn-about-pin/requirements-for-kra-pin-registration',
-  article_body: `A KRA PIN (Personal Identification Number) is the tax number the Kenya Revenue Authority issues to individuals and businesses. Registration is online on the iTax portal. Residents receive their PIN certificate straight after finishing the online form.
+  article_body: `This KRA PIN registration checklist shows the documents you need for each type of applicant and the iTax steps to get your PIN certificate.
+
+A KRA PIN (Personal Identification Number) is the tax number the Kenya Revenue Authority issues to individuals and businesses. Registration is online on the iTax portal. Residents receive their PIN certificate straight after finishing the online form.
 
 ## What you need
 
@@ -36,7 +38,37 @@ If you do not yet have taxable income but need a PIN, KRA allows a PIN without o
 
 ## Non-residents
 
-Non-residents receive an acknowledgement receipt and take it, with their documents, to a KRA iTax office to complete registration.`,
+Non-residents receive an acknowledgement receipt and take it, with their documents, to a KRA iTax office to complete registration.
+
+## Common mistakes when registering for a PIN
+
+- **Using an email you cannot open.** iTax sends a one-time password to the address you enter.
+- **Entering details that do not match your ID.** Mismatched names or dates of birth stop the registration.
+- **Registering twice.** One person should hold one PIN. If you forget yours, reprint it from iTax instead of registering again.
+
+## After you get your PIN
+
+Keep the certificate safe and file returns on time once you have a tax obligation, even if you owe no tax. Late filing can attract penalties.`,
+  keywords: [
+    "KRA PIN registration",
+    "how to get a KRA PIN",
+    "KRA PIN requirements",
+    "KRA PIN certificate",
+    "iTax PIN registration",
+    "KRA PIN for students",
+    "KRA PIN for employed",
+    "PIN without obligation",
+  ],
+  key_takeaways: [
+    "Residents need their ID details, an email and a phone number; employed residents add their employer's PIN.",
+    "Residents receive the PIN certificate straight after the online form.",
+    "A KRA PIN has 11 characters, starting with A and ending with a letter.",
+  ],
+  methodology: "The checklist follows the requirements published on the KRA website for each applicant type. It does not submit anything on your behalf.",
+  sources: [
+    { label: "KRA: Requirements for KRA PIN registration", url: "https://www.kra.go.ke/en/individual/individual-pin-registration/learn-about-pin/requirements-for-kra-pin-registration" },
+    { label: "Kenya Revenue Authority (KRA)", url: "https://www.kra.go.ke" },
+  ],
   faq: [
     {
       q: 'What do I need to get a KRA PIN?',

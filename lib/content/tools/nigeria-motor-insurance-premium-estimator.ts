@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Car Insurance Cost Nigeria 2026: Third Party ₦15,000 vs Comprehensive (5%)',
+  title: "Car Insurance Cost Nigeria 2026: Premium Estimator",
   description:
     'Estimate the yearly cost of third party or comprehensive motor insurance in Nigeria for a private car, goods vehicle or motorcycle, using NAICOM rates.',
   meta_description:
@@ -37,7 +37,37 @@ Third party is the legal minimum and the cheapest, but pays nothing for your own
 
 ## Check your policy
 
-Verify any policy on the Nigeria Insurance Industry Database (NIID) with your plate or chassis number. Buy only from licensed insurers.`,
+Verify any policy on the Nigeria Insurance Industry Database (NIID) with your plate or chassis number. Buy only from licensed insurers.
+
+## Common mistakes with motor insurance
+
+- **Using the old ₦5,000 rate.** The private-car third party premium has been ₦15,000 since 1 January 2023.
+- **Buying from an unlicensed seller.** Verify your policy on the NIID with your plate or chassis number.
+- **Assuming third party covers your car.** It only covers damage you cause to others.
+
+## Worked example
+
+A car valued at ₦4,000,000 needs at least 5% of its value, ₦200,000, for a comprehensive policy, against ₦15,000 for third party only.`,
+  keywords: [
+    "car insurance cost Nigeria",
+    "third party insurance Nigeria",
+    "third party insurance ₦15,000",
+    "comprehensive car insurance Nigeria",
+    "NAICOM motor insurance rates",
+    "motor insurance premium calculator",
+    "how much is car insurance in Nigeria",
+    "NIID verification",
+  ],
+  key_takeaways: [
+    "Third party insurance is ₦15,000 for a private car (₦3m property damage limit), ₦20,000 for an owner goods vehicle and ₦3,000 for a motorcycle.",
+    "Comprehensive premiums cannot be below 5% of the sum insured after discounts.",
+    "Some sites still quote the old ₦5,000 rate, which is out of date.",
+  ],
+  methodology: "Third party rates follow NAICOM circular NAICOM/DPR/CIR/46/2022 (effective 1 January 2023). Comprehensive premium = vehicle value × your insurer's rate, floored at 5%.",
+  sources: [
+    { label: "National Insurance Commission (NAICOM)", url: "https://www.naicom.gov.ng" },
+    { label: "Nairametrics: NAICOM third party rates", url: "https://nairametrics.com/2022/12/24/naicom-increases-third-party-motor-insurance-by-200-to-n15000/" },
+  ],
   faq: [
     {
       q: 'How much is third party car insurance in Nigeria?',

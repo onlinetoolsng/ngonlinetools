@@ -2,7 +2,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Profit Margin & Markup Calculator: Set Your Selling Price',
+  title: "Profit Margin & Markup Calculator: Set Your Price",
   description:
     'Work out your selling price from cost and a target margin or markup, or find the margin and markup from your cost and price. Includes profit per unit and for a batch.',
   meta_description:
@@ -32,7 +32,45 @@ Margin tells you how much of each naira of sales is profit, so it is the better 
 
 ## What the numbers leave out
 
-These figures are before VAT, overheads such as rent and staff, discounts and tax. A product needs a high enough margin to cover those costs and still leave a profit.`,
+These figures are before VAT, overheads such as rent and staff, discounts and tax. A product needs a high enough margin to cover those costs and still leave a profit.
+
+## Common mistakes with margin and markup
+
+- **Using markup when you mean margin.** Adding 25% to cost gives a 20% margin, not 25%.
+- **Forgetting VAT and overheads.** The figures here are before VAT, rent, wages and tax.
+- **Pricing by competitor only.** Check that your margin still covers your costs and leaves a profit.
+
+## Worked example
+
+You buy at ₦5,000. A 25% margin means a price of ₦6,666.67 and a profit of ₦1,666.67. A 30% markup means a price of ₦6,500 and a profit of ₦1,500.
+
+## Quick reference: margin and the markup it needs
+
+| Target margin | Markup on cost |
+|---|---|
+| 10% | 11.1% |
+| 20% | 25% |
+| 25% | 33.3% |
+| 30% | 42.9% |
+| 40% | 66.7% |
+| 50% | 100% |`,
+  keywords: [
+    "profit margin calculator",
+    "markup calculator",
+    "margin vs markup",
+    "selling price calculator",
+    "how to calculate profit margin",
+    "25% margin markup",
+    "pricing calculator Nigeria",
+    "profit per unit",
+  ],
+  key_takeaways: [
+    "Margin = profit ÷ selling price; markup = profit ÷ cost.",
+    "A 25% margin equals a 33.3% markup, and a 50% markup equals a 33.3% margin.",
+    "Price from margin = cost ÷ (1 − margin); price from markup = cost × (1 + markup).",
+  ],
+  methodology: "The calculator applies the standard margin and markup formulas to your cost and target. Figures exclude VAT, overheads and tax.",
+  sources: [],
   faq: [
     {
       q: 'What is the difference between margin and markup?',

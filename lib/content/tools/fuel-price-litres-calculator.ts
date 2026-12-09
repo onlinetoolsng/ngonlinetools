@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Fuel Price to Litres Calculator: Naira to Litres of Petrol & Diesel',
+  title: "Naira to Litres Calculator: Petrol & Diesel",
   description:
     'Convert naira to litres of petrol or diesel, work out what a number of litres costs, or find the cost of filling your tank. Enter the pump price you pay.',
   meta_description:
@@ -30,7 +30,34 @@ Choose petrol or diesel to work in litres. Choose cooking gas to work in kilogra
 
 ## Estimating a trip
 
-To estimate fuel for a journey, work out the litres you need from your car's consumption and the distance, then enter those litres here to get the cost.`,
+To estimate fuel for a journey, work out the litres you need from your car's consumption and the distance, then enter those litres here to get the cost.
+
+## Common mistakes with fuel sums
+
+- **Using last month's price.** Pump prices change and differ by station, so enter today's price.
+- **Mixing litres and kilograms.** Petrol and diesel are sold by the litre; cooking gas by the kilogram.
+- **Forgetting what is already in the tank.** Use the tank mode to avoid paying for fuel you do not need.
+
+## Quick estimates
+
+For a fast sum, divide your budget by the price per litre. At an example ₦900 a litre, ₦5,000 buys about 5.6 litres and ₦20,000 about 22.2 litres.`,
+  keywords: [
+    "naira to litres calculator",
+    "how many litres of petrol for 10000 naira",
+    "petrol price to litres",
+    "diesel litres calculator",
+    "cost to fill tank Nigeria",
+    "fuel calculator Nigeria",
+    "how much is 20 litres of petrol",
+    "cooking gas price per kg",
+  ],
+  key_takeaways: [
+    "Litres = amount in naira ÷ price per litre; cost = litres × price.",
+    "At an example ₦900 a litre, ₦10,000 buys about 11.1 litres.",
+    "Enter the pump price you actually pay, because prices change and differ by station.",
+  ],
+  methodology: "The tool does arithmetic only. The price per litre is your input, since pump prices vary by station, state and date. The ₦900 shown is an example, not the current price.",
+  sources: [],
   faq: [
     {
       q: 'How many litres of petrol is ₦10,000?',

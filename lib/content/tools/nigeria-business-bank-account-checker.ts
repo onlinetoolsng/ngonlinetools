@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Business Bank Account Requirements Nigeria: Documents Checklist by Business Type',
+  title: "Business Account Requirements Nigeria: Checklist",
   description:
     'See the documents Nigerian banks typically ask for when opening a business account, for a business name, limited company, partnership or NGO, and tick them off as you collect them.',
   meta_description:
@@ -36,7 +36,37 @@ Most banks want CAC registration first. Registering the business is usually the 
 
 ## Compare before you choose
 
-Ask each bank about the opening deposit, monthly charges, transfer fees, cards and POS options. These differ between banks and change often.`,
+Ask each bank about the opening deposit, monthly charges, transfer fees, cards and POS options. These differ between banks and change often.
+
+## Common mistakes when opening a business account
+
+- **Registering late.** Most banks need the CAC certificate before opening a business current account.
+- **Mixed-up names.** The name on your ID, BVN and CAC documents should match exactly.
+- **Not asking about charges.** Compare opening deposits, maintenance and transfer fees before you choose a bank.
+
+## Keep copies ready
+
+Scan your documents into one folder, and keep originals ready for the branch. This speeds up opening and any later account changes.`,
+  keywords: [
+    "business account requirements Nigeria",
+    "documents to open business account",
+    "open business account Nigeria",
+    "CAC TIN BVN bank account",
+    "business bank account for business name",
+    "corporate account requirements",
+    "limited company account",
+    "NGO account",
+  ],
+  key_takeaways: [
+    "Typical documents are your CAC certificate, TIN, signatories' ID and BVN, proof of address and photos.",
+    "Companies also add the Memorandum and Articles and a board resolution.",
+    "Requirements vary by bank, so confirm with yours.",
+  ],
+  methodology: "The checklist lists documents banks commonly request for each business type. It is not an official list and no fees or minimum balances are stated.",
+  sources: [
+    { label: "Central Bank of Nigeria (CBN)", url: "https://www.cbn.gov.ng" },
+    { label: "Corporate Affairs Commission (CAC)", url: "https://www.cac.gov.ng" },
+  ],
   faq: [
     {
       q: 'What do I need to open a business account in Nigeria?',

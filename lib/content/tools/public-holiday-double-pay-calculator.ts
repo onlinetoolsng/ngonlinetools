@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Public Holiday Pay & Overtime Calculator Kenya: Double Pay Explained',
+  title: "Public Holiday & Overtime Pay Calculator Kenya",
   description:
     'Work out overtime at 1.5 times and public holiday or rest day work at double pay in Kenya, from your monthly salary and the hours you worked.',
   meta_description:
@@ -39,7 +39,36 @@ A public holiday is a paid day off. If you work, you are paid at double the hour
 
 ## Time off in lieu
 
-Some employers agree a replacement day off instead of cash. Check your contract and agree it in writing.`,
+Some employers agree a replacement day off instead of cash. Check your contract and agree it in writing.
+
+## Common mistakes with holiday and overtime pay
+
+- **Applying double pay to the whole day's pay.** Double pay applies to the hours worked on the holiday.
+- **Using the wrong hourly rate.** Divide monthly pay by 208 hours, or by the hours in your contract.
+- **Forgetting your normal holiday pay.** A public holiday is a paid day off, so the extra is the premium over normal pay.
+
+## Worked example
+
+On KES 30,000 a month, the hourly rate is about KES 144.23. Ten overtime hours at 1.5 times is about KES 2,163, and eight holiday hours at 2 times is about KES 2,308.`,
+  keywords: [
+    "public holiday pay Kenya",
+    "double pay public holiday Kenya",
+    "overtime calculator Kenya",
+    "Labour Day pay",
+    "overtime 1.5 times Kenya",
+    "rest day pay",
+    "Employment Act Kenya overtime",
+    "Regulation of Wages Order",
+  ],
+  key_takeaways: [
+    "Overtime on a normal day is 1.5 times the hourly rate; rest day and public holiday work is at least 2 times.",
+    "Hourly rate = monthly pay ÷ 208 hours (a 52-hour week × 4).",
+    "The Order covers certain employees, and contracts can give more.",
+  ],
+  methodology: "Hourly rate = monthly pay ÷ hours per month (208 by default). Overtime is paid at 1.5 times and rest-day or public-holiday hours at 2 times, based on the Regulation of Wages (General) Order and the Employment Act.",
+  sources: [
+    { label: "Kenya Law (Employment Act, 2007)", url: "https://kenyalaw.org" },
+  ],
   faq: [
     {
       q: 'How much is double pay for a public holiday in Kenya?',

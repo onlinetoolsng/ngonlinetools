@@ -2,7 +2,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Savings Challenge Calculator: Save ₦1,000 Daily, 52-Week Plan & Targets',
+  title: "Savings Challenge Calculator: Daily, Weekly & 52-Week",
   description:
     'Find out how much you will have saved by putting aside a fixed amount daily or weekly, run the 52-week challenge, or work out the daily amount needed to hit a target.',
   meta_description:
@@ -25,7 +25,44 @@ If you already have a target, enter it with the number of days to see how much t
 
 ## Keep it realistic
 
-Pick an amount you can keep up. The 52-week plan gets expensive towards the end, so consider a smaller step or starting with the largest week first. The totals here are simple addition. Money kept in an interest-bearing account or investment would earn more.`,
+Pick an amount you can keep up. The 52-week plan gets expensive towards the end, so consider a smaller step or starting with the largest week first. The totals here are simple addition. Money kept in an interest-bearing account or investment would earn more.
+
+## Common mistakes with savings challenges
+
+- **Starting too high.** In the 52-week plan the last weeks are the largest, so use a smaller step if your income is tight.
+- **Ignoring interest.** The totals here are deposits only, so money in an interest-bearing account will grow beyond them.
+- **Skipping weeks.** Missing one early week is easy to repair; missing several late weeks is not. Front-loading the big weeks can help.
+
+## Keep it automatic
+
+Set a standing order or a locked savings feature, so each deposit happens without a decision.
+
+## Quick reference: what steady saving adds up to
+
+| Habit | Saved in a year |
+|---|---|
+| ₦500 a day (365 days) | ₦182,500 |
+| ₦1,000 a day | ₦365,000 |
+| ₦2,000 a day | ₦730,000 |
+| ₦5,000 a week (52 weeks) | ₦260,000 |
+| ₦10,000 a week | ₦520,000 |`,
+  keywords: [
+    "savings challenge calculator",
+    "52 week savings challenge",
+    "save 1000 naira daily",
+    "how much is 1000 naira daily for a year",
+    "daily savings plan",
+    "weekly savings calculator",
+    "savings target calculator",
+    "365 day savings challenge",
+  ],
+  key_takeaways: [
+    "₦1,000 saved every day for 365 days is ₦365,000.",
+    "The 52-week challenge starting at ₦1,000 and adding ₦1,000 a week saves ₦1,378,000.",
+    "₦500,000 in a year needs about ₦1,370 a day.",
+  ],
+  methodology: "Totals are plain addition of your deposits with no interest. The 52-week total is 52 × start + step × (51 × 52 ÷ 2).",
+  sources: [],
   faq: [
     {
       q: 'How much is ₦1,000 saved every day for a year?',

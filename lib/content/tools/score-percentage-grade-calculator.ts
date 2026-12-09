@@ -2,7 +2,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Score to Percentage Calculator: Marks, Weighted Grades (e.g. 31.25/50)',
+  title: "Score to Percentage Calculator (31.25/50 & More)",
   description:
     'Turn any score into a percentage and grade, or combine continuous assessment and exam marks with their weights to get a final percentage.',
   meta_description:
@@ -28,7 +28,44 @@ The calculator does this for any number of components and scales the result if y
 
 ## Letter grades
 
-The tool shows a letter grade using a common Nigerian university scale: A from 70%, B from 60%, C from 50%, D from 45%, E from 40% and F below. Schools set their own cut-offs, so check your handbook.`,
+The tool shows a letter grade using a common Nigerian university scale: A from 70%, B from 60%, C from 50%, D from 45%, E from 40% and F below. Schools set their own cut-offs, so check your handbook.
+
+## Common mistakes with scores and percentages
+
+- **Averaging percentages without weights.** A test worth 10% should not count the same as an exam worth 70%.
+- **Adding marks from different totals.** Convert each score to a percentage before combining.
+- **Assuming the same grade bands everywhere.** Your school may use different cut-offs from the common A 70+, B 60+, C 50+ scale.
+
+## Worked example
+
+CA of 24 out of 30 is 80%; an exam of 52 out of 70 is 74.29%. With weights of 30% and 70% the final mark is 76%, a grade A on the scale above.
+
+## Quick reference: common scores as percentages
+
+| Score | Percentage |
+|---|---|
+| 15 out of 20 | 75% |
+| 28 out of 40 | 70% |
+| 35 out of 50 | 70% |
+| 45 out of 60 | 75% |
+| 62 out of 100 | 62% |`,
+  keywords: [
+    "score to percentage calculator",
+    "marks to percentage",
+    "31.25 out of 50 percentage",
+    "weighted grade calculator",
+    "CA and exam score calculator",
+    "percentage calculator marks",
+    "how to calculate percentage of marks",
+    "grade calculator Nigeria",
+  ],
+  key_takeaways: [
+    "Percentage = score ÷ total × 100, so 31.25 out of 50 is 62.5%.",
+    "Weighted grade = sum of (component % × weight), scaled if weights do not add to 100%.",
+    "Grade bands shown are a common Nigerian university scale: A from 70%, B from 60%, C from 50%.",
+  ],
+  methodology: "Each component is converted to a percentage, multiplied by its weight and summed. The grade bands (A 70+, B 60+, C 50+, D 45+, E 40+) are a common scale, and your school may differ.",
+  sources: [],
   faq: [
     {
       q: 'What is 31.25 out of 50 as a percentage?',

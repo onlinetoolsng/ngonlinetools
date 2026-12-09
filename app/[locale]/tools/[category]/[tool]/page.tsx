@@ -6,6 +6,7 @@ import { TOOLS, getToolBySlug } from '@/lib/registry/tools'
 import { CATEGORIES, getCategoryBadgeClass } from '@/lib/registry/categories'
 import {
   generateToolSchema,
+  generateArticleSchema,
   generateFAQSchema,
   generateBreadcrumbSchema,
 } from '@/lib/schema/schemas'
@@ -16,6 +17,8 @@ import { BackButton } from '@/components/layout/BackButton'
 import { ToolWrapper } from '@/components/tools/ToolWrapper'
 import { ReviewedBy } from '@/components/seo/ReviewedBy'
 import { ContentDisclaimer } from '@/components/seo/ContentDisclaimer'
+import { KeyTakeaways } from '@/components/seo/KeyTakeaways'
+import { SourcesAndMethod } from '@/components/seo/SourcesAndMethod'
 import { disclaimerKindForCategory } from '@/lib/site/people'
 import { Header } from '@/components/layout/Header'
 import { Footer } from '@/components/layout/Footer'
@@ -68,9 +71,17 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
   const BASE_URL = 'https://www.toolbase.com.ng'
   const url      = localizedUrl(locale, `/tools/${category}/${toolSlug}`)
 
+  // Keep the page title inside the ~60 character window search results show:
+  // add the brand suffix only when it still fits.
+  const withBrand = `${toolContent.title} | ToolBase`
+  const pageTitle = withBrand.length <= 65 ? withBrand : toolContent.title
+  const keywords  = toolContent.keywords && toolContent.keywords.length ? toolContent.keywords : undefined
+
   return {
-    title:       `${toolContent.title} | ToolBase`,
+    title:       pageTitle,
     description: toolContent.meta_description ?? toolContent.description ?? '',
+    ...(keywords ? { keywords } : {}),
+    authors: [{ name: 'ToolBase Editorial Team', url: `${BASE_URL}/about` }],
     alternates: {
       canonical: url,
     },
@@ -753,6 +764,16 @@ export default async function ToolPage({ params }: { params: Promise<Params> }) 
     { label: toolContent.title, href: localePath(locale, `/tools/${category}/${toolSlug}`) },
   ]
 
+  // ── Cited sources (E-E-A-T) ──
+  const sourceList: { label: string; url: string }[] = [
+    ...(toolContent.sources ?? []),
+    ...(toolContent.source_url && !(toolContent.sources ?? []).some((x: { url: string }) => x.url === toolContent.source_url)
+      ? [{ label: 'Primary source', url: toolContent.source_url }]
+      : []),
+  ]
+  const citationList = sourceList.map((x) => ({ name: x.label, url: x.url }))
+  const toolMeta = getToolBySlug(toolSlug)
+
   // ── Structured data ──
   const schemas = [
     generateToolSchema({
@@ -762,7 +783,22 @@ export default async function ToolPage({ params }: { params: Promise<Params> }) 
       category,
       locale,
       lastReviewed: toolContent.last_updated ?? null,
+      keywords:    toolContent.keywords,
+      citations:   citationList,
     }),
+    ...(toolContent.article_body && toolContent.article_title && toolContent.last_updated
+      ? [generateArticleSchema({
+          title:         toolContent.article_title,
+          description:   toolContent.meta_description ?? toolContent.description ?? '',
+          url:           toolUrl,
+          datePublished: toolMeta?.launchDate ?? toolContent.last_updated,
+          dateModified:  toolContent.last_updated,
+          imageUrl:      `${BASE_URL}/og/tool-default.png`,
+          wordCount:     toolContent.article_body.split(/\s+/).filter(Boolean).length,
+          keywords:      toolContent.keywords,
+          citations:     citationList,
+        })]
+      : []),
     ...(faqs.length > 0 ? [generateFAQSchema(faqs)] : []),
     generateBreadcrumbSchema(
       breadcrumbItems.map(b => ({ name: b.label, url: `${BASE_URL}${b.href}` }))
@@ -896,6 +932,8 @@ export default async function ToolPage({ params }: { params: Promise<Params> }) 
                   />
                 )}
 
+                <KeyTakeaways items={toolContent.key_takeaways ?? []} />
+
                 {/* Supplementary addition — always on top, own column,
                     never touches the original article_body below it. */}
                 {contentAddition && (
@@ -921,6 +959,15 @@ export default async function ToolPage({ params }: { params: Promise<Params> }) 
                     // so tables, bold, lists, and headings all work here too.
                     <BlogMarkdownRenderer content={articleBody} locale={locale} />
                   )
+                )}
+
+                {(toolContent.methodology || (toolContent.sources ?? []).length > 0) && (
+                  <SourcesAndMethod
+                    locale={locale}
+                    methodology={toolContent.methodology ?? null}
+                    sources={sourceList}
+                    lastVerified={lastUpdated}
+                  />
                 )}
               </section>
             )}

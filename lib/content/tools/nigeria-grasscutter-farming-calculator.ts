@@ -4,7 +4,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Grasscutter Farming Calculator Nigeria: Startup Cost & Profit Estimate',
+  title: "Grasscutter Farming Calculator Nigeria: Cost & Profit",
   description:
     'Estimate the startup cost, first-sale month, break-even point and 3-year profit of a grasscutter farm in Nigeria, using your own prices and breeding assumptions.',
   meta_description:
@@ -38,7 +38,34 @@ Breeding stock prices, feed costs and selling prices vary widely by supplier, lo
 
 ## Risks to plan for
 
-Disease and mortality, dry-season grass shortage, poor-quality breeding stock and fighting between males all reduce output. Lower the survival percentage to test a pessimistic case.`,
+Disease and mortality, dry-season grass shortage, poor-quality breeding stock and fighting between males all reduce output. Lower the survival percentage to test a pessimistic case.
+
+## Common mistakes when planning a grasscutter farm
+
+- **Expecting quick income.** Gestation alone is about five months, and young need more months to reach market size, so plan to fund feed and upkeep for about a year.
+- **Housing two adult males together.** Males fight, so keep one male per colony of females.
+- **Using optimistic survival rates.** Test a lower survival percentage to see whether the farm still breaks even.
+
+## How to use the results
+
+Look first at the first-sale month and break-even month. If break-even falls after your loan or savings run out, reduce the number of colonies or lower the startup cost before you buy stock.`,
+  keywords: [
+    "grasscutter farming in Nigeria",
+    "grasscutter farming profit",
+    "how much to start grasscutter farming",
+    "grasscutter breeding cycle",
+    "grasscutter gestation period",
+    "grasscutter cage size",
+    "grasscutter farming business plan",
+    "price of grasscutter",
+  ],
+  key_takeaways: [
+    "Gestation is about 152 days and a litter averages about 4, so first sales usually come around month 12.",
+    "A colony is one male with about four females in roughly 1.6 to 2 m² of space.",
+    "All prices are your inputs: replace the placeholders with local quotes.",
+  ],
+  methodology: "The model runs month by month for 36 months using published grasscutter biology (about 5 months gestation, litter size, survival to sale). Costs and prices are inputs, not market data, so they must come from your own quotes.",
+  sources: [],
   faq: [
     {
       q: 'How much does it cost to start grasscutter farming in Nigeria?',

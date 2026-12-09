@@ -4,7 +4,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'FGN Savings Bond Calculator: Quarterly Interest & Returns (2026)',
+  title: "FGN Savings Bond Calculator: Quarterly Interest 2026",
   description:
     'Work out the quarterly interest, total returns and payment schedule on an FGN Savings Bond for any amount, using the latest DMO rates for the 2-year and 3-year bonds.',
   meta_description:
@@ -41,7 +41,37 @@ The bond pays the coupon out and does not reinvest it. If you reinvested each pa
 
 ## Tax
 
-The DMO circular states that the bonds qualify as government securities for tax exemption under the Companies Income Tax and Personal Income Tax laws. Rules can change, so the calculator has an optional tax field. Leave it at 0% if no tax applies to you, and confirm with the current DMO circular or a tax adviser.`,
+The DMO circular states that the bonds qualify as government securities for tax exemption under the Companies Income Tax and Personal Income Tax laws. Rules can change, so the calculator has an optional tax field. Leave it at 0% if no tax applies to you, and confirm with the current DMO circular or a tax adviser.
+
+## Common mistakes with savings bonds
+
+- **Comparing the coupon with other rates incorrectly.** The coupon is paid quarterly and is not reinvested, so compare it on the same basis.
+- **Assuming the rate is fixed for every offer.** The DMO sets a new rate each month, and your bond keeps the rate of the offer you bought.
+- **Ignoring inflation.** A fixed coupon can lose purchasing power when prices rise faster than the rate.
+
+## Who buys FGN Savings Bonds
+
+Retail investors who want regular quarterly income and the return of their principal at maturity, from ₦5,000 in units of ₦1,000.`,
+  keywords: [
+    "FGN savings bond calculator",
+    "FGN savings bond rate November 2026",
+    "FGN savings bond returns",
+    "how much will 1 million earn FGN savings bond",
+    "FGN savings bond interest quarterly",
+    "DMO savings bond",
+    "FGN bond coupon",
+    "FGN savings bond 2 year 3 year",
+  ],
+  key_takeaways: [
+    "The November 2026 offer pays 13.25% a year on the 2-year bond and 14.25% on the 3-year bond.",
+    "₦1,000,000 at 14.25% pays ₦35,625 every quarter and returns the principal at maturity.",
+    "Units cost ₦1,000 with a ₦5,000 minimum; the DMO resets rates monthly.",
+  ],
+  methodology: "Quarterly coupon = principal × annual rate ÷ 4, with the principal repaid at maturity. Rates are from the DMO's November 2026 offer and change every month.",
+  sources: [
+    { label: "Debt Management Office (DMO)", url: "https://www.dmo.gov.ng" },
+    { label: "Nairametrics: DMO November 2026 FGN Savings Bond rates", url: "https://nairametrics.com/2026/11/02/dmo-raises-fgn-savings-bond-rates-to-13-25-14-25-for-november/" },
+  ],
   faq: [
     {
       q: 'What is the FGN Savings Bond rate this month?',

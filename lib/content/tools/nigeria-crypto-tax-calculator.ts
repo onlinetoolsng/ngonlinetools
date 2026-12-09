@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Crypto Tax Calculator Nigeria 2026: Tax on Bitcoin and Digital Asset Gains',
+  title: "Crypto Tax Calculator Nigeria: Tax on Gains",
   description:
     'Estimate Nigerian tax on crypto gains: add your disposals, enter your other income and see the extra tax under the Nigeria Tax Act 2025 bands.',
   meta_description:
@@ -39,7 +39,36 @@ The calculator takes your yearly tax with the gain and subtracts your yearly tax
 
 ## Important limits
 
-Companies are taxed differently. Valuing swaps, airdrops and staking income, and the treatment of exemptions, can be technical. Use this as an estimate and speak to a tax adviser before filing.`,
+Companies are taxed differently. Valuing swaps, airdrops and staking income, and the treatment of exemptions, can be technical. Use this as an estimate and speak to a tax adviser before filing.
+
+## Common mistakes with crypto tax
+
+- **Ignoring swaps.** Exchanging one asset for another can be a disposal, so record both sides.
+- **Forgetting fees.** Trading and network fees can reduce the gain.
+- **Offsetting losses against salary.** Digital asset losses can only offset gains from similar transactions.
+
+## Keep records
+
+Keep a dated log of every purchase, sale and swap with the naira value at the time. Good records make filing easier and support your figures if the tax authority asks.`,
+  keywords: [
+    "crypto tax Nigeria",
+    "do you pay tax on crypto in Nigeria",
+    "Bitcoin tax Nigeria",
+    "digital asset tax",
+    "crypto capital gains Nigeria",
+    "Nigeria Tax Act crypto",
+    "crypto tax calculator",
+    "NFT tax Nigeria",
+  ],
+  key_takeaways: [
+    "Under the Nigeria Tax Act 2025, profits from digital assets are taxable from 1 January 2026.",
+    "For individuals the gain is added to other income and taxed at progressive rates up to 25%.",
+    "Losses can only offset gains from similar transactions.",
+  ],
+  methodology: "Gain = sale value − cost − fees per disposal. The extra tax is yearly PAYE on your other income plus net gains, minus PAYE on other income alone. Valuation of swaps, staking and airdrops can be technical, so get advice.",
+  sources: [
+    { label: "Nigeria Tax Act 2025 (gazetted text)", url: "https://www.lirs.gov.ng/assets/docs/Gazette%20-%20NIGERIA%20TAX%20ACT,%202025.pdf" },
+  ],
   faq: [
     {
       q: 'Do I pay tax on crypto in Nigeria?',

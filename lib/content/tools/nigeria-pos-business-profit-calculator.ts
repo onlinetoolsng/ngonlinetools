@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'POS Business Profit Calculator Nigeria: Daily & Monthly Earnings',
+  title: "POS Business Profit Calculator Nigeria",
   description:
     'Work out how much a POS agent business can earn: enter withdrawals per day, what you charge customers, what your provider charges you and your costs.',
   meta_description:
@@ -26,7 +26,38 @@ Use your own numbers for the average withdrawal, the percentage and minimum you 
 
 ## What to watch
 
-The profit per transaction is thin, so a small change in the provider's rate or a quiet week moves the result a lot. Failed transactions, disputes and cash-handling errors are not in the calculation. Test a slower day by lowering the daily transactions.`,
+The profit per transaction is thin, so a small change in the provider's rate or a quiet week moves the result a lot. Failed transactions, disputes and cash-handling errors are not in the calculation. Test a slower day by lowering the daily transactions.
+
+## Common mistakes when starting a POS business
+
+- **Counting revenue as profit.** What you charge customers is not your profit until you subtract the provider's charge and your costs.
+- **Underestimating costs.** Rent, power, data and staff time all reduce the monthly figure.
+- **Ignoring slow days.** Lower the daily transactions to see whether you still cover your costs.
+
+## What to compare
+
+Compare the break-even number of transactions with the number you realistically handle on a quiet day. If the gap is wide, the business may not be viable at that location.
+
+## Worked example with the tool's starting inputs
+
+A customer withdraws ₦15,000. You charge 0.5%, which is ₦75, but your minimum is ₦100, so you charge ₦100. If your provider takes 0.3% (₦45), you earn ₦55 on that transaction. At 40 withdrawals a day for 26 days, that is 1,040 transactions and ₦57,200 before costs. With ₦45,000 of rent and other costs, the monthly profit is ₦12,200. These are example figures, so replace them with yours.`,
+  keywords: [
+    "POS business profit Nigeria",
+    "how much does POS business make",
+    "POS agent earnings",
+    "POS business calculator",
+    "POS withdrawal charges profit",
+    "Moniepoint Opay agent profit",
+    "POS break-even",
+    "POS float",
+  ],
+  key_takeaways: [
+    "Profit per transaction = what you charge the customer − what your provider charges you.",
+    "Monthly profit = profit per transaction × transactions − rent and other costs.",
+    "All charges and costs are your inputs.",
+  ],
+  methodology: "The tool applies your charge (the higher of a percentage and a minimum) and your provider's rate to an average transaction, then scales to monthly volume and subtracts costs. It ignores failed transactions and taxes.",
+  sources: [],
   faq: [
     {
       q: 'How much does a POS business make in Nigeria?',

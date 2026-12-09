@@ -4,13 +4,15 @@ import type { ToolContent } from './types'
 
 const content: ToolContent = {
   mode: 'patch',
-  title: 'Land Size Converter Nigeria: Plots, Acres, Hectares & Square Metres',
+  title: "Land Size Converter Nigeria: Plots, Acres, Hectares",
   description:
     'Convert plots, acres, hectares, square metres and square feet, or enter length by width in feet or metres to get the area and number of plots instantly.',
   meta_description:
     'How many plots make an acre or hectare in Nigeria? Convert 60 by 120, 50 by 100 or any size to square metres, acres and plots with a free land calculator.',
   last_updated: '2026-11-26',
-  content_addition: `## Quick answers: plot sizes in Nigeria
+  content_addition: `This land size converter for Nigeria changes plots, acres, hectares, square metres and square feet into one another, and works out areas from length and width.
+
+## Quick answers: plot sizes in Nigeria
 
 Plot sizes are not set by law. They vary by state, estate and developer. The two sizes below are the most common, and the calculator also lets you enter your own plot size.
 
@@ -32,7 +34,34 @@ Plot sizes are not set by law. They vary by state, estate and developer. The two
 | 1 hectare (10,000 m²) | about 14.95 | about 21.53 |
 | 750 m² | about 1.12 | about 1.61 |
 
-These are gross figures. Roads, drainage and setbacks in an estate layout usually reduce the number of usable plots.`,
+These are gross figures. Roads, drainage and setbacks in an estate layout usually reduce the number of usable plots.
+
+## Common mistakes when measuring land
+
+- **Assuming one plot size.** A plot is 60 × 120 ft in some Lagos estates and 50 × 100 ft elsewhere. Always check the survey plan.
+- **Mixing feet and metres.** A 50 × 100 plot in feet is about 464.5 m²; entered as metres it is 5,000 m². Choose the right unit.
+- **Counting every plot in an acre.** Roads, drainage and setbacks take land, so the usable number of plots is usually lower than the arithmetic result.
+
+## Tip for buyers
+
+Ask the seller for the survey plan and compare its stated area in square metres with the converter result. A difference of more than a few square metres is worth questioning before you pay.`,
+  keywords: [
+    "land size converter Nigeria",
+    "how many plots make an acre",
+    "60 by 120 in square meters",
+    "plot to acre converter",
+    "hectare to plots",
+    "50 by 100 plot size",
+    "square metres to plots",
+    "Lagos plot size",
+  ],
+  key_takeaways: [
+    "A 60 × 120 ft plot is about 668.9 m² (0.165 acre); a 50 × 100 ft plot is about 464.5 m².",
+    "One acre is about 6 plots of 60 × 120 ft or 8.7 plots of 50 × 100 ft.",
+    "One hectare is about 15 plots of 60 × 120 ft or 21.5 plots of 50 × 100 ft.",
+  ],
+  methodology: "Conversions use 1 acre = 4,046.86 m², 1 hectare = 10,000 m² and 1 foot = 0.3048 m. Plot counts divide the total area by the plot area. Plot sizes are not set by law, so enter your own if the survey plan differs.",
+  sources: [],
   faq: [
     {
       q: 'How many plots make an acre in Nigeria?',

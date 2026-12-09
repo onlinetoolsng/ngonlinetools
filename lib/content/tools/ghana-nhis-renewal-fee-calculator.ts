@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Ghana NHIS Renewal Fee Calculator: Who Pays Premium and Household Cost',
+  title: "Ghana NHIS Renewal Cost: Who Pays and Who Is Exempt",
   description:
     'See who pays NHIS premium in Ghana and who is exempt, and add up your household\'s renewal cost with the premium and processing fee from your NHIA district office.',
   meta_description:
@@ -43,7 +43,36 @@ Defaulters must wait a month before accessing care again, except pregnant women,
 
 ## Using the calculator
 
-Enter how many people in your household fall into each group, then add the premium and fee your district office quotes. The tool totals the cost for the household.`,
+Enter how many people in your household fall into each group, then add the premium and fee your district office quotes. The tool totals the cost for the household.
+
+## Common mistakes with NHIS renewal
+
+- **Assuming everyone pays the same.** Premium depends on your category, and many groups are exempt.
+- **Letting the card lapse.** Defaulters wait a month before care resumes, except pregnant women, children under five and people aged 70 and above.
+- **Paying the wrong amount.** The NHIA does not publish one premium figure, so ask your district office.
+
+## Planning for a household
+
+Count each person in the right category, enter the premium and fee you were quoted, and the tool shows the total for the household.`,
+  keywords: [
+    "NHIS renewal cost Ghana",
+    "how much to renew NHIS in Ghana",
+    "NHIS exempt Ghana",
+    "NHIS premium informal sector",
+    "NHIS for SSNIT contributors",
+    "NHIS multi-year renewal",
+    "NHIS children under 18",
+    "NHIA Ghana",
+  ],
+  key_takeaways: [
+    "Exempt from premium: children under 18, pregnant women, people aged 70+, indigents, active SSNIT contributors and SSNIT pensioners under 70.",
+    "Informal sector adults pay an income-related premium set by the NHIA.",
+    "A four-year renewal has offered up to 50% off the processing fee.",
+  ],
+  methodology: "The tool multiplies the premium and processing fee you enter by the household members who owe them. Premiums are not published as a single figure, so use your district office's quote.",
+  sources: [
+    { label: "National Health Insurance Scheme, Ghana: about the NHIS", url: "https://nhis.gov.gh/about" },
+  ],
   faq: [
     {
       q: 'Who does not pay NHIS premium in Ghana?',

@@ -3,15 +3,17 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Ghana Land Purchase Costs 2026: Stamp Duty, Lands Commission Fees & Lawyer',
+  title: "Ghana Land Purchase Costs: Stamp Duty & Fees 2026",
   description:
     'Add up the costs of buying land in Ghana on top of the price: stamp duty, Lands Commission search and registration fees, lawyer, agent and survey.',
   meta_description:
-    'What does it cost to buy land in Ghana beyond the price? Stamp duty 0.25-1%, Lands Commission fees per acre, lawyer fees. Free breakdown calculator.',
+    "Ghana land purchase costs: add stamp duty, Lands Commission fees, lawyer, agent and survey costs to the price. Free calculator with a full breakdown.",
   article_title: 'What It Costs to Buy and Register Land in Ghana',
   last_updated: '2026-11-27',
   source_url: 'https://yen.com.gh/real-estate/314541-land-registration-fees-ghana-2026-full-list-official-charges/',
-  article_body: `The price of land in Ghana is only part of what you pay. These are the main extra costs.
+  article_body: `Ghana land purchase costs go well beyond the price of the land. This calculator adds stamp duty, Lands Commission fees, lawyer, agent and survey costs.
+
+The price of land in Ghana is only part of what you pay. These are the main extra costs.
 
 ## Lands Commission fees (2026 schedule as reported)
 
@@ -40,7 +42,38 @@ Published guides put stamp duty, Lands Commission fees and legal costs together 
 
 ## Protect yourself
 
-Do an official Lands Commission search before paying, use a licensed lawyer, and confirm the site plan and signatures. Foreigners may hold leases, not freehold.`,
+Do an official Lands Commission search before paying, use a licensed lawyer, and confirm the site plan and signatures. Foreigners may hold leases, not freehold.
+
+## Common mistakes when buying land
+
+- **Paying before a search.** Do an official Lands Commission search first to confirm the owner.
+- **Forgetting stamp duty.** It must be paid before the Lands Commission accepts registration.
+- **Skipping a licensed lawyer.** The lawyer checks the seller's right to sell, drafts the indenture and handles registration.
+
+## Typical total
+
+Guides put stamp duty, Lands Commission fees and legal costs at roughly 6% to 8% of the price for a straightforward resale. Enter your own rates for an exact estimate.`,
+  keywords: [
+    "Ghana land purchase costs",
+    "cost of buying land in Ghana",
+    "Ghana stamp duty on land",
+    "Lands Commission fees 2026",
+    "land registration fees Ghana",
+    "land indenture cost",
+    "Ghana land title cost",
+    "buying land in Ghana lawyer fees",
+    "land search fee Ghana",
+  ],
+  key_takeaways: [
+    "Lands Commission fees: first registration GH₵1,148 to 1,178 per acre, transfer GH₵973 per acre, plus search and deed fees.",
+    "Stamp duty is tiered, from about 0.25% to 1% of value; lawyers commonly charge 2% to 6%.",
+    "Foreigners may hold leases, not freehold.",
+  ],
+  methodology: "Fees are added from the Lands Commission schedule as reported for 2026, with stamp duty, lawyer and agent as percentages of price that you can edit. Registration fees are charged per acre or part of an acre.",
+  sources: [
+    { label: "Ghana Lands Commission", url: "https://www.lc.gov.gh" },
+    { label: "Yen.com.gh: land registration fees 2026", url: "https://yen.com.gh/real-estate/314541-land-registration-fees-ghana-2026-full-list-official-charges/" },
+  ],
   faq: [
     {
       q: 'How much is stamp duty on land in Ghana?',

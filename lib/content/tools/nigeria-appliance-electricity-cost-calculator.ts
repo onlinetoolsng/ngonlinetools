@@ -2,7 +2,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Appliance Electricity Cost Calculator Nigeria: kWh and Naira per Month',
+  title: "Appliance Electricity Cost Calculator Nigeria (kWh)",
   description:
     'Estimate how many kWh your appliances use and what they cost each month at your tariff, with the biggest power users ranked. Includes optional 7.5% VAT.',
   meta_description:
@@ -27,7 +27,34 @@ Heating and cooling appliances such as air conditioners, irons, water heaters an
 
 ## Cutting the bill
 
-Switch to LED bulbs, run the iron in short bursts, set the air conditioner higher, and unplug idle devices. The table ranks appliances by monthly cost so you can see which change matters most.`,
+Switch to LED bulbs, run the iron in short bursts, set the air conditioner higher, and unplug idle devices. The table ranks appliances by monthly cost so you can see which change matters most.
+
+## Common mistakes when estimating appliance costs
+
+- **Using peak wattage for the whole day.** Fridges and air conditioners cycle on and off, so real use is often lower than rated power.
+- **Forgetting standby power.** Chargers, TVs and decoders draw power when idle.
+- **Using the wrong tariff.** Use the rate on your vending receipt, not an average.
+
+## How to cut the bill
+
+The table ranks appliances by monthly cost. Start with the biggest line, for example raising the air conditioner temperature or shortening iron use, and re-run the numbers.`,
+  keywords: [
+    "appliance electricity cost calculator",
+    "how much does AC cost per month Nigeria",
+    "kWh calculator",
+    "electricity cost of fridge",
+    "watts to kWh",
+    "electricity bill estimator",
+    "how many units does an AC use",
+    "power consumption calculator",
+  ],
+  key_takeaways: [
+    "kWh = watts × hours ÷ 1,000, then multiply by your tariff.",
+    "A 900 W air conditioner used 6 hours a day uses about 162 kWh in 30 days.",
+    "Air conditioners, irons and water heaters use the most.",
+  ],
+  methodology: "Energy is watts × hours × quantity ÷ 1,000 per day, multiplied by days and your tariff, with optional 7.5% VAT. Wattages shown are typical examples and should be replaced with your appliance labels.",
+  sources: [],
   faq: [
     {
       q: 'How do I calculate how many kWh an appliance uses?',

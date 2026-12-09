@@ -2,7 +2,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Multi-State PAYE Remittance Calculator Nigeria: PAYE by State for Employers',
+  title: "Multi-State PAYE Calculator Nigeria for Employers",
   description:
     'Employers with staff in several states can calculate each employee\'s monthly PAYE and see the total to remit to each state tax authority.',
   meta_description:
@@ -30,7 +30,36 @@ Enter each employee's monthly gross pay, their monthly pensionable pay (basic pl
 
 ## What it leaves out
 
-The tool does not apply rent relief, NHF, life insurance or other reliefs, so an employee's actual PAYE may be lower. Use it for planning and for estimating the split between states.`,
+The tool does not apply rent relief, NHF, life insurance or other reliefs, so an employee's actual PAYE may be lower. Use it for planning and for estimating the split between states.
+
+## Common mistakes with state PAYE
+
+- **Using the office state.** PAYE generally follows where the employee lives, not where the employer's office is.
+- **Forgetting the FCT.** The Federal Capital Territory is handled separately from the states.
+- **Skipping reliefs.** This tool excludes rent relief and other reliefs, so real PAYE can be lower.
+
+## Using the result
+
+Treat the state totals as a planning figure. File using your payroll system's final numbers and each state's forms, and confirm residence details for staff who work remotely.`,
+  keywords: [
+    "multi-state PAYE",
+    "PAYE remittance by state",
+    "PAYE state of residence",
+    "employer PAYE multiple states",
+    "PAYE per employee calculator",
+    "state internal revenue PAYE",
+    "Nigeria payroll tax by state",
+    "PAYE remittance calculator",
+  ],
+  key_takeaways: [
+    "PAYE generally goes to the state where the employee lives, not where the office is.",
+    "The tool computes each employee's monthly PAYE and totals it by state.",
+    "It applies 8% pension and the 2026 bands only, with no other reliefs.",
+  ],
+  methodology: "Monthly PAYE = Nigeria Tax Act 2025 annual PAYE on (gross × 12 − 8% pension) ÷ 12, summed by state of residence. Confirm each state's rules with its internal revenue service.",
+  sources: [
+    { label: "Nigeria Tax Act 2025 (gazetted text)", url: "https://www.lirs.gov.ng/assets/docs/Gazette%20-%20NIGERIA%20TAX%20ACT,%202025.pdf" },
+  ],
   faq: [
     {
       q: 'Which state do I remit PAYE to?',

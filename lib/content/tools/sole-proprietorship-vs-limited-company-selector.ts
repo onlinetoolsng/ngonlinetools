@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Sole Proprietorship vs Limited Company: Which Should You Register?',
+  title: "Sole Proprietorship vs Limited Company Selector",
   description:
     'Answer six quick questions about liability, owners, investors and growth to see whether a business name or a limited company suits you in Nigeria or Ghana.',
   meta_description:
@@ -36,7 +36,37 @@ Choose a company if you want to protect personal assets, plan to take investors,
 
 ## Before you register
 
-Fees, share capital requirements and filing duties change. Check them with the registry or a professional. This tool gives general guidance only.`,
+Fees, share capital requirements and filing duties change. Check them with the registry or a professional. This tool gives general guidance only.
+
+## Common mistakes when choosing a structure
+
+- **Registering a company only because it sounds bigger.** If you work alone in a low-risk business, a business name is simpler and cheaper.
+- **Ignoring personal liability.** A sole proprietor's personal assets can be reached by business creditors.
+- **Forgetting the paperwork.** Companies have yearly filing duties, so budget for an accountant.
+
+## Changing later
+
+You can start as a business name and incorporate later. Plan how you will move contracts, bank accounts and licences when you do.`,
+  keywords: [
+    "sole proprietorship vs limited company",
+    "business name or company Nigeria",
+    "sole proprietorship Ghana",
+    "limited company vs sole trader",
+    "types of business registration",
+    "register business name or company",
+    "CAC business name vs company",
+    "Registrar General Ghana business types",
+  ],
+  key_takeaways: [
+    "A limited company is a separate legal person with limited liability; a sole proprietor is personally liable.",
+    "Companies pay company income tax; sole proprietors are taxed on profit as personal income.",
+    "Companies can issue shares; business names are simpler and cheaper to set up.",
+  ],
+  methodology: "The selector scores six answers (liability concern, owners, investors, large contracts, growth and tolerance for admin) and suggests a company when the score reaches 3. It is general guidance, not legal or tax advice.",
+  sources: [
+    { label: "Corporate Affairs Commission (CAC)", url: "https://www.cac.gov.ng" },
+    { label: "Registrar-General's Department, Ghana", url: "https://rgd.gov.gh" },
+  ],
   faq: [
     {
       q: 'What is the difference between a sole proprietorship and a limited company?',

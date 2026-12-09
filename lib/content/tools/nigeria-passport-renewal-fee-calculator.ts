@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Nigeria Passport Renewal Fee 2026: Cost & Processing Time Calculator',
+  title: "Nigeria Passport Renewal Fee 2026: Cost & Timeline",
   description:
     'Work out the cost of a fresh, renewed or corrected Nigerian international passport, in naira or dollars, with the expected processing time from your enrolment date.',
   meta_description:
@@ -42,7 +42,37 @@ Per year of validity the two booklets cost the same in naira (₦20,000 a year).
 
 ## Before you pay
 
-Fees and procedures change. Always confirm the current amount on the official NIS passport portal before you make a payment.`,
+Fees and procedures change. Always confirm the current amount on the official NIS passport portal before you make a payment.
+
+## Common mistakes when renewing a passport
+
+- **Paying more than the official fee.** Use the official portal's payment reference and avoid touts.
+- **Forgetting bank charges.** NIS fees exclude them, so the amount leaving your account can be slightly higher.
+- **Expecting a fixed delivery date.** The 21-day and 42-day figures are service targets from enrolment, not guarantees, so apply well before you travel.
+
+## 5-year or 10-year?
+
+In Nigeria both booklets cost ₦20,000 per year of validity. Abroad, the 10-year passport is cheaper per year ($23 against $30). The 64-page booklet also gives more pages for visas and stamps.`,
+  keywords: [
+    "Nigeria passport renewal fee 2026",
+    "how much is passport renewal in Nigeria",
+    "5 year passport cost Nigeria",
+    "10 year passport cost",
+    "passport processing time Nigeria",
+    "Nigeria international passport fees",
+    "NIS passport fee",
+    "passport renewal timeline",
+  ],
+  key_takeaways: [
+    "Renewal costs ₦100,000 for the 32-page (5-year) passport and ₦200,000 for the 64-page (10-year) passport in Nigeria.",
+    "Abroad the fees are $150 and $230. NIS fees exclude bank charges.",
+    "Renewal targets about 21 days after enrolment; fresh applications about 42 days.",
+  ],
+  methodology: "Fees and processing times come from the Nigeria Immigration Service Service Level Agreement revised in April 2026. Cost per year of validity is the fee divided by the years the booklet is valid.",
+  sources: [
+    { label: "Nigeria Immigration Service: Service Level Agreement 2026 (PDF)", url: "https://immigration.gov.ng/wp-content/uploads/2026/04/SERVICE-LEVEL-AGREEMENT-2026_.pdf" },
+    { label: "Nigeria Immigration Service", url: "https://immigration.gov.ng" },
+  ],
   faq: [
     {
       q: 'How much is passport renewal in Nigeria in 2026?',

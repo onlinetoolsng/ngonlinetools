@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Data Plan Cost per GB Calculator Nigeria: Compare MTN, Airtel, Glo & 9mobile',
+  title: "Data Cost per GB Calculator: MTN, Airtel, Glo, 9mobile",
   description:
     'Compare any data plans by cost per GB and cost per day. Enter the price, size and validity from your network and see which plan is cheapest.',
   meta_description:
@@ -28,7 +28,34 @@ Enter each plan's name, price, size and validity from your network's current pri
 
 ## Things the number does not capture
 
-Network coverage and speed in your area, night or social-media bundles, and whether unused data rolls over all affect real value. Prices change, so always use your network's latest list.`,
+Network coverage and speed in your area, night or social-media bundles, and whether unused data rolls over all affect real value. Prices change, so always use your network's latest list.
+
+## Common mistakes when comparing data plans
+
+- **Looking only at the headline price.** A large plan can cost less per GB, but only if you use it before it expires.
+- **Ignoring validity.** Check the cost per day as well as per GB.
+- **Forgetting special bundles.** Night plans and app bundles are not directly comparable with general data.
+
+## How to compare fairly
+
+Enter the plans you can actually buy, estimate how many GB you use in a month, and pick the cheapest option that covers that amount.`,
+  keywords: [
+    "data cost per GB Nigeria",
+    "cheapest data plan Nigeria",
+    "MTN data plan per GB",
+    "Airtel data plan comparison",
+    "Glo data plan",
+    "9mobile data",
+    "data bundle calculator",
+    "how to calculate cost per GB",
+  ],
+  key_takeaways: [
+    "Cost per GB = price ÷ size in GB; for MB plans divide by 1,024 first.",
+    "A bigger plan is not always cheaper per GB, so compare each one.",
+    "You enter the plans, so the comparison matches what you can actually buy.",
+  ],
+  methodology: "Cost per GB is price divided by size in GB, and cost per day is price divided by validity. No network prices are built in, because they change often.",
+  sources: [],
   faq: [
     {
       q: 'How do I calculate the cost per GB of a data plan?',

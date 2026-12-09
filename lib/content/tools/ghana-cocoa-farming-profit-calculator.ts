@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Cocoa Farming Profit Calculator Ghana 2026/27: Income per Acre and Bag',
+  title: "Cocoa Farming Profit Calculator Ghana 2026/27",
   description:
     'Estimate what a cocoa farm earns in Ghana: enter acres or hectares, yield and your costs, with the 2026/27 COCOBOD producer price prefilled.',
   meta_description:
@@ -32,7 +32,37 @@ A 2026 study puts average productivity at around 400 kg per hectare. Well-manage
 
 ## What to keep in mind
 
-The calculator does not model the years before young trees bear, hired labour peaks, price changes through the season or deductions. Use your own records for the costs.`,
+The calculator does not model the years before young trees bear, hired labour peaks, price changes through the season or deductions. Use your own records for the costs.
+
+## Common mistakes when estimating cocoa income
+
+- **Assuming the national average for your farm.** Yield depends on tree age, variety, disease and care.
+- **Ignoring years before trees bear.** Young farms have costs but no harvest for several years.
+- **Using last season's price.** COCOBOD reviews the producer price every season.
+
+## Use the break-even yield
+
+The break-even yield shows how many kilograms per hectare you need to cover your costs at the current price. If your yield is below it, look at disease control and tree age before expanding.`,
+  keywords: [
+    "cocoa farming Ghana profit",
+    "cocoa price per bag 2026",
+    "COCOBOD producer price 2026/27",
+    "how much do cocoa farmers earn in Ghana",
+    "cocoa yield per hectare Ghana",
+    "cocoa farming income per acre",
+    "GH¢2,650 cocoa bag",
+    "cocoa farm calculator",
+  ],
+  key_takeaways: [
+    "The 2026/27 producer price is GH₵42,400 a tonne, or GH₵2,650 per 64 kg bag.",
+    "Average productivity is reported at about 400 kg per hectare.",
+    "Profit = revenue − your labour, input and other costs; cost figures are placeholders.",
+  ],
+  methodology: "Revenue = tonnes harvested × producer price. Costs, yield and farm size are your inputs. The producer price is the COCOBOD 2026/27 figure and is reviewed every season.",
+  sources: [
+    { label: "GNA: Ghana opens 2026/27 cocoa season", url: "https://gna.org.gh/2026/09/ghana-opens-2026-27-cocoa-season-with-producer-price-of-ghc-42400-per-tonne/" },
+    { label: "COCOBOD", url: "https://cocobod.gh" },
+  ],
   faq: [
     {
       q: 'What is the cocoa producer price in Ghana for 2026/27?',

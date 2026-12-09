@@ -2,11 +2,11 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'RSA Pension Calculator Nigeria: Contributions, Tax Relief & Balance',
+  title: "RSA Pension Calculator Nigeria: Contributions & Tax",
   description:
     'Work out your monthly RSA contributions (8% employee, 10% employer), how much PAYE they save you, and a projected balance at retirement.',
   meta_description:
-    'How much goes into your RSA each month? Calculate Nigerian pension contributions, PAYE saved and your projected RSA balance with voluntary top-ups.',
+    "RSA pension calculator for Nigeria: work out monthly RSA contributions (8% employee, 10% employer), the PAYE you save and a projected balance.",
   article_title: 'How RSA Pension Contributions Work in Nigeria',
   last_updated: '2026-11-27',
   article_body: `A Retirement Savings Account (RSA) is the individual pension account that every employee in the contributory pension scheme holds with a Pension Fund Administrator (PFA). This calculator shows what goes in each month, what it saves you in tax, and what the account could grow to.
@@ -30,7 +30,37 @@ You can add voluntary contributions to your RSA. They count towards your yearly 
 
 ## Projecting your balance
 
-Enter your current RSA balance, years to retirement, an expected annual return and a yearly pay rise. The calculator compounds contributions monthly and grows them with your salary. Returns are not guaranteed, so test low and high cases. The result is in nominal naira and ignores inflation.`,
+Enter your current RSA balance, years to retirement, an expected annual return and a yearly pay rise. The calculator compounds contributions monthly and grows them with your salary. Returns are not guaranteed, so test low and high cases. The result is in nominal naira and ignores inflation.
+
+## Common mistakes with RSA contributions
+
+- **Using gross pay as the base.** The 18% minimum applies to basic, housing and transport only.
+- **Assuming a fixed return.** The projection depends on the return you enter, so test a low and a high case.
+- **Ignoring the tax benefit.** Your contribution reduces taxable income, so a higher rate payer saves more tax per naira contributed.
+
+## Voluntary contributions
+
+Voluntary top-ups raise both your balance and your tax saving. Enter a monthly amount and compare the result with the minimum-only case.`,
+  keywords: [
+    "RSA pension calculator Nigeria",
+    "RSA contribution rate",
+    "8% employee 10% employer pension",
+    "RSA tax relief",
+    "voluntary contribution RSA",
+    "RSA balance at retirement",
+    "pension contribution calculator",
+    "PenCom RSA",
+  ],
+  key_takeaways: [
+    "The minimum is 18% of monthly emoluments: 8% from you and 10% from your employer.",
+    "Emoluments are basic salary plus housing and transport allowances.",
+    "Your contribution comes off taxable income before PAYE, which the tool shows as tax saved.",
+  ],
+  methodology: "Contribution minimums follow the Pension Reform Act 2014. Tax saved compares PAYE on the Nigeria Tax Act 2025 bands with and without your contribution. The balance projection compounds monthly using the return and pay rise you enter.",
+  sources: [
+    { label: "PenCom (National Pension Commission)", url: "https://www.pencom.gov.ng" },
+    { label: "Nigeria Tax Act 2025 (gazetted text)", url: "https://www.lirs.gov.ng/assets/docs/Gazette%20-%20NIGERIA%20TAX%20ACT,%202025.pdf" },
+  ],
   faq: [
     {
       q: 'How much is the RSA contribution in Nigeria?',

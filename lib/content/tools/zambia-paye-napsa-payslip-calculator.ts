@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Zambia PAYE, NAPSA & NHIMA Calculator 2026: Net Pay and Payslip',
+  title: "Zambia PAYE, NAPSA & NHIMA Calculator 2026",
   description:
     'Calculate Zambian net pay from gross salary: PAYE on the 2026 ZRA bands, NAPSA at 5% with the 2026 ceiling, and NHIMA at 1%, shown as a payslip for any month.',
   meta_description:
@@ -43,7 +43,38 @@ NHIMA, the National Health Insurance Management Authority, takes 1% of basic sal
 
 ## Notes
 
-By default the calculator applies PAYE to your gross pay and does not deduct NAPSA first. A switch lets you test the other treatment. Budget proposals for 2027 would change the top PAYE rate, but they are not law until Parliament passes them, so this tool uses the rates currently in force.`,
+By default the calculator applies PAYE to your gross pay and does not deduct NAPSA first. A switch lets you test the other treatment. Budget proposals for 2027 would change the top PAYE rate, but they are not law until Parliament passes them, so this tool uses the rates currently in force.
+
+## Common mistakes with Zambian payroll
+
+- **Taxing only part of pay.** PAYE is on taxable pay through the bands, and the first K5,100 a month is untaxed.
+- **Forgetting the NAPSA ceiling.** Above K37,236 a month, NAPSA stops rising and caps at K1,861.80 for the employee.
+- **Using gross instead of basic for NHIMA.** NHIMA is 1% of basic salary.
+
+## Using the payslip view
+
+Choose the month and year, enter gross and basic pay, and read the payslip table. The band table underneath shows exactly how the PAYE figure is built.`,
+  keywords: [
+    "Zambia PAYE calculator",
+    "Zambia net pay calculator",
+    "NAPSA contribution 2026",
+    "NHIMA contribution",
+    "Zambia payslip",
+    "Zambia tax bands 2026",
+    "Zambia salary calculator",
+    "PAYE Zambia K10,000",
+  ],
+  key_takeaways: [
+    "The first K5,100 a month is untaxed, then 20% to K7,100, 30% to K9,200 and 37% above.",
+    "NAPSA is 5% of gross up to a K37,236 monthly ceiling (maximum K1,861.80); NHIMA is 1% of basic.",
+    "K10,000 gross gives PAYE of K1,326 and net pay of about K8,074.",
+  ],
+  methodology: "PAYE is applied to monthly pay through the 2026 ZRA bands. NAPSA is 5% of gross up to the 2026 earnings ceiling and NHIMA is 1% of basic pay. Budget proposals not yet enacted are excluded.",
+  sources: [
+    { label: "PwC Worldwide Tax Summaries: Zambia individual taxes", url: "https://taxsummaries.pwc.com/Zambia/Individual/Taxes-on-personal-income" },
+    { label: "Zambia Revenue Authority (ZRA)", url: "https://www.zra.org.zm" },
+    { label: "NAPSA", url: "https://www.napsa.co.zm" },
+  ],
   faq: [
     {
       q: 'How much is PAYE on K10,000 in Zambia?',

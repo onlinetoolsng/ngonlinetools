@@ -3,11 +3,11 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'VAT Registration Threshold: Nigeria, Ghana & Kenya (Do You Need to Register?)',
+  title: "VAT Registration Threshold: Nigeria, Ghana, Kenya",
   description:
     'Check whether your business must register for VAT in Nigeria, Ghana or Kenya from your annual turnover, and see the registration steps.',
   meta_description:
-    'Do you need to register for VAT? Nigeria ₦100m small business rule, Ghana GH₵750,000 and Kenya KES 5 million. Check your turnover and get the steps.',
+    "VAT registration threshold checker for Nigeria, Ghana and Kenya: test your turnover against the threshold and see the registration steps.",
   article_title: 'VAT Registration Thresholds in Nigeria, Ghana and Kenya',
   last_updated: '2026-11-27',
   article_body: `Whether you must register for VAT depends on your country and your turnover. Thresholds change and some sources disagree, so the calculator lets you edit the threshold it uses.
@@ -30,7 +30,38 @@ Foreign suppliers of digital services to customers in these countries may have t
 
 ## Voluntary registration
 
-You can often register below the threshold, for example to recover VAT on purchases. Think about the extra filing work first.`,
+You can often register below the threshold, for example to recover VAT on purchases. Think about the extra filing work first.
+
+## Common mistakes with VAT registration
+
+- **Waiting until you are over the line.** In Kenya you must register within 30 days of reaching the threshold.
+- **Forgetting the professional services rule in Nigeria.** Professionals are not treated as small businesses, whatever their turnover.
+- **Counting exempt sales.** In Kenya only taxable turnover counts towards the threshold.
+
+## Voluntary registration
+
+Registering below the threshold lets you recover VAT on purchases, but adds filing duties. Weigh the recovery against the extra work.`,
+  keywords: [
+    "VAT registration threshold",
+    "do I need to register for VAT Nigeria",
+    "VAT threshold Ghana",
+    "VAT threshold Kenya",
+    "small business VAT exemption Nigeria",
+    "VAT registration Kenya 30 days",
+    "VAT certificate",
+    "₦100 million VAT",
+  ],
+  key_takeaways: [
+    "Nigeria: small businesses (turnover up to ₦100m, fixed assets under ₦250m, no professional services) are exempt.",
+    "Ghana: GH₵750,000 a year for goods; Kenya: KES 5 million, with registration within 30 days.",
+    "Thresholds change and sources disagree in places, so the threshold field is editable.",
+  ],
+  methodology: "The checker compares your turnover with the threshold for the country (editable) and, for Nigeria, applies the small-business test. Always confirm the current threshold with the tax authority.",
+  sources: [
+    { label: "Nigeria Tax Act 2025 (gazetted text)", url: "https://www.lirs.gov.ng/assets/docs/Gazette%20-%20NIGERIA%20TAX%20ACT,%202025.pdf" },
+    { label: "Ghana Revenue Authority (GRA)", url: "https://gra.gov.gh" },
+    { label: "Kenya Revenue Authority (KRA)", url: "https://www.kra.go.ke" },
+  ],
   faq: [
     {
       q: 'What is the VAT registration threshold in Nigeria?',

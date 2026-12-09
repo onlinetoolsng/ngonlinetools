@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Agricultural Loans in Nigeria 2026: Where Farmers Can Borrow',
+  title: "Agricultural Loans in Nigeria 2026: Where to Borrow",
   description:
     'Find which agricultural loan options may suit you in Nigeria, see the status of NIRSAL, BOA, BOI and the CBN schemes, and get a checklist of documents.',
   meta_description:
@@ -36,7 +36,38 @@ Most lenders want valid ID, BVN and NIN, bank statements, a simple business plan
 
 ## Be careful
 
-Programme rules, interest rates and availability change. Never pay anyone to process a government loan, and compare the full cost of any loan, including fees and the repayment schedule.`,
+Programme rules, interest rates and availability change. Never pay anyone to process a government loan, and compare the full cost of any loan, including fees and the repayment schedule.
+
+## Common mistakes when seeking a farm loan
+
+- **Relying on old guides.** Several CBN schemes listed online are closed or suspended.
+- **Paying an agent.** Never pay anyone to process a government loan.
+- **Not preparing a plan.** Lenders want costs, expected income and a repayment plan, so prepare a simple farm budget.
+
+## Compare the full cost
+
+Ask each lender for the interest rate, fees, grace period and repayment schedule. A lower rate with high fees can cost more than it seems.`,
+  keywords: [
+    "agricultural loan Nigeria",
+    "farm loan Nigeria 2026",
+    "NIRSAL guarantee",
+    "Bank of Agriculture loan",
+    "Anchor Borrowers Programme status",
+    "how to get a farm loan",
+    "CBN agricultural loan",
+    "agro loan documents",
+  ],
+  key_takeaways: [
+    "The Anchor Borrowers' Programme was discontinued, and CBN suspended new intervention applications in 2024.",
+    "NIRSAL guarantees part of the risk on bank loans; it reported over ₦100 billion guaranteed in 2025.",
+    "Other options: Bank of Agriculture, Bank of Industry, cooperatives and state schemes.",
+  ],
+  methodology: "The finder lists lenders and programmes by borrower type, with the latest status we could confirm. Programme rules and rates change, so confirm with each institution.",
+  sources: [
+    { label: "NIRSAL", url: "https://www.nirsal.com" },
+    { label: "Bank of Agriculture", url: "https://www.boagric.com" },
+    { label: "Central Bank of Nigeria (CBN)", url: "https://www.cbn.gov.ng" },
+  ],
   faq: [
     {
       q: 'Is the CBN Anchor Borrowers\' Programme still open?',

@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Maternity Leave Calculator: Kenya, Nigeria & Ghana (Dates and Pay)',
+  title: "Maternity Leave Calculator: Kenya, Nigeria & Ghana",
   description:
     'Work out your maternity leave start and end dates, return-to-work date and maternity pay in Kenya, Nigeria or Ghana, based on your due date and salary.',
   meta_description:
@@ -34,7 +34,37 @@ Yes. Leave is counted in calendar days, so weekends and public holidays inside t
 
 ## How the calculator works
 
-Enter your due date, and the start of your leave fills in with a typical date for the country (you can change it). It adds the number of days of leave, shows the last day of leave and the date you return, and works out pay at the legal minimum or at the percentage your employer pays. It also shows how far that falls short of your full salary.`,
+Enter your due date, and the start of your leave fills in with a typical date for the country (you can change it). It adds the number of days of leave, shows the last day of leave and the date you return, and works out pay at the legal minimum or at the percentage your employer pays. It also shows how far that falls short of your full salary.
+
+## Common mistakes with maternity leave
+
+- **Counting working days.** Leave is counted in calendar days, so weekends and public holidays are included.
+- **Assuming full pay everywhere.** Kenya and Ghana require full pay; Nigeria's Labour Act requires at least 50%.
+- **Missing the notice.** In Kenya you should give at least seven days' written notice, or as soon as is reasonable.
+
+## Check your contract
+
+Employers and some public services give more than the legal minimum. Enter your employer's pay percentage to see your real figure.`,
+  keywords: [
+    "maternity leave calculator",
+    "maternity leave Kenya",
+    "maternity leave Nigeria",
+    "maternity leave Ghana",
+    "how long is maternity leave",
+    "maternity pay",
+    "does maternity leave include weekends",
+    "paternity leave Kenya",
+  ],
+  key_takeaways: [
+    "Kenya: 3 months (90 days) on full pay; Nigeria: 12 weeks on at least 50% pay; Ghana: 12 weeks on full pay, plus 2 weeks for caesarean, abnormal birth or twins.",
+    "Leave is counted in calendar days, so weekends are included.",
+    "Kenyan fathers get two weeks of paternity leave.",
+  ],
+  methodology: "Dates add the statutory number of calendar days to your start date. Pay compares the legal or employer percentage with full salary. Contracts and civil-service rules can give more than the legal minimum.",
+  sources: [
+    { label: "Kenya Law (Employment Act, 2007)", url: "https://kenyalaw.org" },
+    { label: "ILO NATLEX labour law database", url: "https://natlex.ilo.org" },
+  ],
   faq: [
     {
       q: 'How long is maternity leave in Kenya?',

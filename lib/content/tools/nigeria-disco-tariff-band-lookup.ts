@@ -3,14 +3,16 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Electricity Band Checker Nigeria: Which Tariff Band (A to E) Should You Pay?',
+  title: "Electricity Band Checker Nigeria: Band A to E Hours",
   description:
     'Check which electricity tariff band your hours of supply qualify for, see the minimum hours for Bands A to E, and estimate how much you could save if you are over-banded.',
   meta_description:
-    'Band A, B, C, D or E? See the minimum daily hours for each NERC electricity band, check if you are over-banded, and estimate your monthly saving.',
+    "Electricity band checker for Nigeria: see the minimum daily hours for Bands A to E, check if you are over-banded and estimate your monthly saving.",
   article_title: 'Electricity Bands A to E in Nigeria: Hours of Supply and Rates',
   last_updated: '2026-11-27',
-  article_body: `Nigerian electricity customers are grouped into five bands, A to E, by how many hours of supply their feeder delivers each day. A higher band means more hours promised and a higher price per unit. The band belongs to your feeder, not to you personally.
+  article_body: `This electricity band checker for Nigeria shows which tariff band your hours of supply qualify for and whether you may be paying the wrong rate.
+
+Nigerian electricity customers are grouped into five bands, A to E, by how many hours of supply their feeder delivers each day. A higher band means more hours promised and a higher price per unit. The band belongs to your feeder, not to you personally.
 
 ## Minimum supply by band
 
@@ -32,7 +34,36 @@ Enter the average hours of supply you actually get, your charged band and your m
 
 ## What to do if you are over-banded
 
-Check your feeder's band on your DisCo app or notice, keep a log of outage hours, and take the evidence to your DisCo. If the problem is not resolved you can escalate to the NERC office in your state. Rules and timelines can change, so confirm the current complaint process with your DisCo or NERC.`,
+Check your feeder's band on your DisCo app or notice, keep a log of outage hours, and take the evidence to your DisCo. If the problem is not resolved you can escalate to the NERC office in your state. Rules and timelines can change, so confirm the current complaint process with your DisCo or NERC.
+
+## Common mistakes with electricity bands
+
+- **Assuming your band follows your house.** Bands belong to the feeder, so neighbours on another feeder may be on a different band.
+- **Guessing your hours.** Keep a simple log of outage hours over a few weeks before you complain.
+- **Using another DisCo's rates.** Bands B to E differ between DisCos, so enter the rate on your own receipt.
+
+## What to do if you are over-banded
+
+Gather your outage log, compare it with the band minimum, and take the evidence to your DisCo. If the problem continues, escalate to the NERC office in your state.`,
+  keywords: [
+    "electricity band checker Nigeria",
+    "Band A hours of light",
+    "Band A 20 hours",
+    "electricity band A B C D E",
+    "DisCo band",
+    "am I over-banded",
+    "NERC band tariff",
+    "Band A per unit",
+  ],
+  key_takeaways: [
+    "Minimum daily supply is 20 hours for Band A, 16 for B, 12 for C, 8 for D and 4 for E.",
+    "Band A is about ₦209.50 per kWh; Bands B to E differ by DisCo.",
+    "If your supply is below your band's minimum, you may be over-banded.",
+  ],
+  methodology: "Band hours follow the NERC service-based tariff. The checker compares your average daily supply with each band minimum and estimates the monthly saving at the rates you enter, including 7.5% VAT.",
+  sources: [
+    { label: "NERC (Nigerian Electricity Regulatory Commission)", url: "https://nerc.gov.ng" },
+  ],
   faq: [
     {
       q: 'How many hours of light do I need for Band A?',

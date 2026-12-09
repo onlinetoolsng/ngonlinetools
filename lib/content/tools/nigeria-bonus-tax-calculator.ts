@@ -2,7 +2,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Bonus Tax Calculator Nigeria 2026: How Much Tax on Your Annual Bonus',
+  title: "Bonus Tax Calculator Nigeria 2026: Tax on Your Bonus",
   description:
     'Find out how much PAYE you will pay on an annual or one-off bonus in Nigeria, the tax rate that applies to it and the amount you take home.',
   meta_description:
@@ -38,7 +38,36 @@ A bonus sits on top of your salary, so it is taxed at your highest band. Someone
 
 ## Payroll timing
 
-Employers may deduct tax on a bonus in the month it is paid. The year-end amount is what this tool estimates, so your payslip may differ in the bonus month.`,
+Employers may deduct tax on a bonus in the month it is paid. The year-end amount is what this tool estimates, so your payslip may differ in the bonus month.
+
+## Common mistakes with bonus tax
+
+- **Looking for a flat bonus rate.** Nigeria does not tax a bonus at a separate flat rate; it joins your income for the year.
+- **Forgetting pension on the bonus.** If your employer takes 8% pension on the bonus, tick the box to include it.
+- **Confusing payslip tax with year-end tax.** Your employer may withhold differently in the bonus month, but the year-end bill follows the bands.
+
+## Worked example
+
+On ₦600,000 a month, a ₦1,500,000 bonus sits inside the 18% band, so it is taxed at 18%, which is ₦270,000, leaving ₦1,230,000.`,
+  keywords: [
+    "bonus tax Nigeria",
+    "how is bonus taxed in Nigeria",
+    "annual bonus tax calculator",
+    "PAYE on bonus",
+    "13th month tax Nigeria",
+    "bonus tax 2026",
+    "tax on end of year bonus",
+    "Nigeria Tax Act bonus",
+  ],
+  key_takeaways: [
+    "A bonus is added to your yearly income and taxed at the top band your total income reaches.",
+    "2026 bands: 0% to ₦800,000, then 15%, 18%, 21%, 23% and 25%.",
+    "The tax on the bonus is yearly PAYE with the bonus minus yearly PAYE without it.",
+  ],
+  methodology: "The tool computes annual PAYE on the Nigeria Tax Act 2025 bands with and without the bonus, after 8% pension and rent relief (20% of rent, capped at ₦500,000). Employers may withhold differently in the bonus month.",
+  sources: [
+    { label: "Nigeria Tax Act 2025 (gazetted text)", url: "https://www.lirs.gov.ng/assets/docs/Gazette%20-%20NIGERIA%20TAX%20ACT,%202025.pdf" },
+  ],
   faq: [
     {
       q: 'How is a bonus taxed in Nigeria?',

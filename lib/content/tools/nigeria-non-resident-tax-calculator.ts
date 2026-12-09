@@ -3,7 +3,7 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Nigeria Tax Residency Checker: Resident vs Non-Resident Tax (183 Days)',
+  title: "Nigeria Tax Residency Checker: 183-Day Rule",
   description:
     'Check whether you are a Nigerian tax resident under the Nigeria Tax Act 2025 and see an indicative tax on Nigerian-source income or worldwide income.',
   meta_description:
@@ -40,7 +40,36 @@ The calculator applies the 2026 personal tax bands to your income. It shows tax 
 
 ## What the estimate leaves out
 
-Reliefs, foreign tax credits, tax treaties and the finer points of the residency rules are not modelled. Non-resident employees and Nigerians abroad can have special treatment, so get advice before relying on a figure.`,
+Reliefs, foreign tax credits, tax treaties and the finer points of the residency rules are not modelled. Non-resident employees and Nigerians abroad can have special treatment, so get advice before relying on a figure.
+
+## Common mistakes with tax residency
+
+- **Counting only days.** The 183-day test is one of several. A permanent home or significant ties can also make you resident.
+- **Assuming being abroad means no Nigerian tax.** Nigerian-source income, such as rent or business income earned in Nigeria, can still be taxed.
+- **Ignoring treaties and credits.** These can reduce double taxation but are not modelled here.
+
+## What to do next
+
+If the checker shows you may be resident, keep a record of your travel days and ties, and speak to a tax adviser before filing.`,
+  keywords: [
+    "Nigeria tax residency",
+    "183 day rule Nigeria",
+    "non-resident tax Nigeria",
+    "NRI tax Nigeria",
+    "resident vs non-resident tax",
+    "tax on foreign income Nigeria",
+    "Nigerians abroad tax",
+    "Nigeria Tax Act residency",
+  ],
+  key_takeaways: [
+    "You are likely resident if domiciled, with a permanent home, significant ties, or 183 days or more in Nigeria in 12 months.",
+    "Residents are taxed on worldwide income; non-residents on Nigerian-source income.",
+    "The tool gives an indicative tax on both views using the 2026 bands.",
+  ],
+  methodology: "The residency test lists the tests in the Nigeria Tax Act 2025. Indicative tax applies the 2026 personal bands to the income taxable under each view, ignoring reliefs, credits and treaties.",
+  sources: [
+    { label: "Nigeria Tax Act 2025 (gazetted text)", url: "https://www.lirs.gov.ng/assets/docs/Gazette%20-%20NIGERIA%20TAX%20ACT,%202025.pdf" },
+  ],
   faq: [
     {
       q: 'Who is a tax resident in Nigeria?',

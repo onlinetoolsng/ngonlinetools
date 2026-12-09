@@ -3,14 +3,16 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Does NHIS Cover It? Nigeria NHIA Coverage Checker (Dental, Surgery, Maternity)',
+  title: "Does NHIS Cover It? Nigeria Coverage Checker",
   description:
     'Search the standard NHIA benefit package to see whether a service such as dental care, caesarean section, dialysis or IVF is generally covered, partly covered or excluded.',
   meta_description:
     'What does NHIS cover in Nigeria? Search dental, eye care, surgery, maternity, dialysis and more to see what is covered, partly covered or excluded.',
   article_title: 'What the NHIS (NHIA) Covers and Excludes in Nigeria',
   last_updated: '2026-11-27',
-  article_body: `The National Health Insurance Authority (NHIA) runs Nigeria's social health insurance. Its standard benefit package covers primary and secondary care. Cover differs between plans and HMOs, so use this checker as a starting point and confirm with your HMO.
+  article_body: `What does NHIS cover? This coverage checker lets you search the standard NHIA benefit package for dental care, surgery, maternity, dialysis and more.
+
+The National Health Insurance Authority (NHIA) runs Nigeria's social health insurance. Its standard benefit package covers primary and secondary care. Cover differs between plans and HMOs, so use this checker as a starting point and confirm with your HMO.
 
 ## What is generally covered
 
@@ -38,7 +40,36 @@ Selected surgical procedures are covered, but not every operation is. For a spec
 
 ## Always confirm
 
-Benefit packages vary by scheme (formal sector, informal sector, vulnerable groups and state schemes), and they are revised. Your HMO's current list is the authority.`,
+Benefit packages vary by scheme (formal sector, informal sector, vulnerable groups and state schemes), and they are revised. Your HMO's current list is the authority.
+
+## Common mistakes with NHIS
+
+- **Assuming every plan covers the same services.** Formal sector, informal sector and state schemes can differ.
+- **Skipping referrals and approvals.** Specialist care and some surgeries need a referral or pre-authorisation.
+- **Going to a non-accredited facility.** Cover usually applies only at facilities on your HMO's list.
+
+## Before any procedure
+
+Ask your HMO three questions: is the procedure on my plan, does it need pre-authorisation, and which facilities can I use? Get the answers in writing where you can.`,
+  keywords: [
+    "what does NHIS cover",
+    "does NHIS cover dental",
+    "does NHIS cover surgery",
+    "NHIS caesarean section",
+    "NHIA benefit package",
+    "NHIS exclusions",
+    "does NHIS cover fibroid surgery",
+    "NHIS IVF",
+  ],
+  key_takeaways: [
+    "Generally covered: outpatient and specialist care, essential drugs, admission, maternity (including caesarean), basic dental and eye care.",
+    "Partly covered: CT/MRI, dialysis, physiotherapy and cancer treatment.",
+    "Generally excluded: cosmetic surgery, IVF, dental implants and complex surgeries.",
+  ],
+  methodology: "The checker summarises the standard NHIA benefit package as described in NHIA materials and Nigerian press reports (2026). Cover varies by plan, HMO and provider, so confirm with your HMO.",
+  sources: [
+    { label: "National Health Insurance Authority (NHIA), Nigeria", url: "https://nhia.gov.ng" },
+  ],
   faq: [
     {
       q: 'Does NHIS cover dental treatment in Nigeria?',

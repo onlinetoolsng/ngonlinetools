@@ -3,11 +3,11 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Diyya Calculator: Blood Money in Naira (Camels, Gold or Silver)',
+  title: "Diyya Calculator: Blood Money in Naira",
   description:
     'Convert the classical measures of diyya (100 camels, 1,000 dinars of gold or silver dirhams) into naira using current prices. A calculation aid, not a ruling.',
   meta_description:
-    'How much is diyya in naira? Convert 100 camels, gold or silver measures at today\'s prices and see partial shares. A calculation aid, not a legal ruling.',
+    "Diyya calculator: convert 100 camels, 1,000 dinars of gold or silver dirhams into naira at current prices. A calculation aid, not a legal ruling.",
   article_title: 'Diyya (Blood Money) in Islamic Law: The Classical Measures',
   last_updated: '2026-11-27',
   article_body: `Diyya is the compensation paid in Islamic law for unlawful killing or injury, instead of or alongside other consequences, depending on the case. This page explains the classical measures and how to convert them into naira. It is not a legal ruling.
@@ -34,7 +34,34 @@ Different cases carry a fraction of the full diyya, for example for injuries or 
 
 ## Important
 
-Diyya is decided under Islamic law and, where it applies, the law of the state and the decision of a court. Who pays and when depends on the case. For any real matter, consult a qualified scholar or a lawyer. This tool only does arithmetic.`,
+Diyya is decided under Islamic law and, where it applies, the law of the state and the decision of a court. Who pays and when depends on the case. For any real matter, consult a qualified scholar or a lawyer. This tool only does arithmetic.
+
+## Common mistakes with diyya figures
+
+- **Treating the tool as a ruling.** It only converts classical measures into naira.
+- **Using one measure for every case.** Schools of thought differ, and partial shares apply in some cases.
+- **Using stale prices.** Camel, gold and silver prices change, so enter current local prices.
+
+## Why several bases are shown
+
+Classical sources give 100 camels, gold or silver equivalents, and scholars differ on the silver weight. The comparison table shows each basis side by side.`,
+  keywords: [
+    "diyya calculator",
+    "diyya amount in naira",
+    "blood money Islam",
+    "diyya 100 camels",
+    "diyya gold silver",
+    "diyya Hanafi",
+    "how much is diyya",
+    "diya calculator",
+  ],
+  key_takeaways: [
+    "Classical full diyya: 100 camels, 1,000 dinars of gold (about 4,250 g), or 12,000 dirhams of silver (majority) or 10,000 (Hanafi).",
+    "Enter prices to convert each measure into naira.",
+    "This is arithmetic, not a legal or religious ruling.",
+  ],
+  methodology: "Each measure is the classical quantity multiplied by the price you enter, with an optional percentage share for partial cases. Scholars differ on the measures, so consult a scholar or lawyer for any real case.",
+  sources: [],
   faq: [
     {
       q: 'What is diyya?',

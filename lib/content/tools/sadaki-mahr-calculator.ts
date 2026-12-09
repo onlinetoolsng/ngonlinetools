@@ -3,11 +3,11 @@
 import type { ToolContent } from './types'
 
 const content: ToolContent = {
-  title: 'Sadaki / Mahr Calculator: Minimum Mahr in Naira by School of Thought',
+  title: "Sadaki / Mahr Calculator: Minimum Mahr in Naira",
   description:
     'Work out the minimum mahr (sadaki) in naira under the Hanafi and Maliki views using silver and gold prices, and split your agreed mahr into prompt and deferred parts.',
   meta_description:
-    'How much is the minimum sadaki or mahr? Calculate it in naira from silver and gold prices under Hanafi and Maliki views, with prompt and deferred shares.',
+    "Sadaki calculator: work out the minimum mahr in naira under the Hanafi and Maliki views from silver and gold prices, and split prompt and deferred mahr.",
   article_title: 'Mahr (Sadaki) in Islamic Marriage: The Minimum and How to Calculate It',
   last_updated: '2026-11-27',
   article_body: `Mahr, called sadaki in Hausa, is the gift the husband gives the wife on marriage. It belongs to her. Scholars agree on its importance but differ on whether there is a fixed minimum.
@@ -33,7 +33,34 @@ Many couples agree to pay part of the mahr at the time of marriage (prompt) and 
 
 ## Important
 
-This tool offers a calculation, not a ruling. Mahr can be a larger amount than any minimum, and what is suitable depends on the couple's agreement and local custom. Ask a qualified scholar for guidance on your own case.`,
+This tool offers a calculation, not a ruling. Mahr can be a larger amount than any minimum, and what is suitable depends on the couple's agreement and local custom. Ask a qualified scholar for guidance on your own case.
+
+## Common mistakes with mahr
+
+- **Treating the minimum as the standard.** The minimum is only a floor, and the amount is whatever the couple agree.
+- **Using old metal prices.** Silver and gold prices move daily, so enter today's prices.
+- **Mixing schools without advice.** Schools differ, so ask a scholar which view applies to you.
+
+## Prompt and deferred
+
+Many couples pay part of the mahr at the wedding and defer the rest. Set the percentage paid now and the tool shows each part.`,
+  keywords: [
+    "sadaki calculator",
+    "mahr calculator",
+    "minimum mahr",
+    "mahr in naira",
+    "Hanafi mahr 10 dirhams",
+    "Maliki mahr",
+    "how much is sadaki",
+    "mahr silver weight",
+  ],
+  key_takeaways: [
+    "Hanafi: minimum 10 dirhams of silver (about 30.6 g); Maliki: 3 dirhams of silver or a quarter dinar of gold.",
+    "Shafi'i and Hanbali set no fixed minimum.",
+    "Enter today's silver and gold prices; this is a calculation, not a ruling.",
+  ],
+  methodology: "The minimum is the school's silver or gold weight multiplied by the price per gram you enter. Scholars differ on the exact weights and on whether a minimum exists, so ask a qualified scholar.",
+  sources: [],
   faq: [
     {
       q: 'What is sadaki?',
