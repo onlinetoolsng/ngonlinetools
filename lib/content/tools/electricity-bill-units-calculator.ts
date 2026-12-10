@@ -15,15 +15,15 @@ const content: ToolContent = {
 
 ## Quick answer: how many units does your money buy?
 
-The table below uses the same method as the calculator: the amount, less 7.5% VAT, divided by the tariff per kWh. It uses ₦209.50/kWh for Band A and ₦66/kWh for Band B as examples. Your DisCo's rate may differ slightly, so pick it in the calculator above for your own figure.
+The table below uses the same method as the calculator: the amount, less 7.5% VAT, divided by the tariff per kWh. It uses ₦225/kWh for Band A and ₦66/kWh for Band B as examples. Your DisCo's rate may differ slightly, so pick it in the calculator above for your own figure.
 
-| Amount paid | Band A (about ₦209.50/kWh) | Band B (about ₦66/kWh) |
+| Amount paid | Band A (about ₦225/kWh) | Band B (about ₦66/kWh) |
 |---|---|---|
-| ₦2,000 | 8.9 kWh | 28.2 kWh |
-| ₦5,000 | 22.2 kWh | 70.5 kWh |
-| ₦10,000 | 44.4 kWh | 140.9 kWh |
-| ₦20,000 | 88.8 kWh | 281.9 kWh |
-| ₦50,000 | 222.0 kWh | 704.7 kWh |
+| ₦2,000 | 8.3 kWh | 28.2 kWh |
+| ₦5,000 | 20.7 kWh | 70.5 kWh |
+| ₦10,000 | 41.3 kWh | 140.9 kWh |
+| ₦20,000 | 82.7 kWh | 281.9 kWh |
+| ₦50,000 | 206.7 kWh | 704.7 kWh |
 
 On a prepaid meter one "unit" is one kilowatt-hour (kWh). The token you receive can be a little lower if your DisCo deducts outstanding debt, a fixed charge or meter-related fees at vending.
 
@@ -51,30 +51,30 @@ Use the units mode when you want to budget. Enter the kWh you expect to use in a
     "DisCo tariff calculator",
   ],
   key_takeaways: [
-    "At about ₦209.50 per kWh (Band A) and 7.5% VAT, ₦5,000 buys about 22 kWh; on Band B (about ₦66) it buys about 70 kWh.",
+    "At about ₦225 per kWh (Band A) and 7.5% VAT, ₦5,000 buys about 21 kWh; on Band B (about ₦66) it buys about 70 kWh.",
     "Units = (amount ÷ 1.075) ÷ tariff per kWh.",
     "Your DisCo's rate, fixed charges and any debt recovery on your receipt can change the result.",
   ],
-  methodology: "Units are the amount less 7.5% VAT, divided by the tariff per kWh. The examples use about ₦209.50 per kWh for Band A and about ₦66 for Band B. Check your vending receipt for your exact rate.",
+  methodology: "Units are the amount less 7.5% VAT, divided by the tariff per kWh. The examples use about ₦225 per kWh for Band A and about ₦66 for Band B. Check your vending receipt for your exact rate.",
   sources: [
     { label: "NERC (Nigerian Electricity Regulatory Commission)", url: "https://nerc.gov.ng" },
   ],
   faq: [
     {
       q: 'How many units of electricity will ₦5,000 buy on a prepaid meter?',
-      a: 'At about ₦209.50/kWh (Band A) after 7.5% VAT, ₦5,000 buys roughly 22 kWh. On a Band B tariff of about ₦66/kWh it buys roughly 70 kWh. Choose your DisCo and band in the calculator for your exact estimate.',
+      a: 'At about ₦225/kWh (Band A) after 7.5% VAT, ₦5,000 buys roughly 21 kWh. On a Band B tariff of about ₦66/kWh it buys roughly 70 kWh. Choose your DisCo and band in the calculator for your exact estimate.',
     },
     {
       q: 'How many units is ₦10,000 on a prepaid meter?',
-      a: 'Roughly 44 kWh on Band A and about 141 kWh on Band B, using this calculator\'s VAT-adjusted method. Debt recovery or fixed charges deducted at vending can reduce the token slightly.',
+      a: 'Roughly 41 kWh on Band A and about 141 kWh on Band B, using this calculator\'s VAT-adjusted method. Debt recovery or fixed charges deducted at vending can reduce the token slightly.',
     },
     {
       q: 'How much is Band A per unit in Nigeria?',
-      a: 'Band A is the highest tariff, reported at about ₦209.50 per kWh for most of the period since mid-2024, with small differences between DisCos. Check your DisCo\'s current tariff order before relying on a specific figure.',
+      a: 'Band A is the highest tariff, about ₦225 per kWh on most DisCos, with Eko and Ikeja a little lower (about ₦209.50 and ₦206.80). Check your DisCo\'s current tariff order before relying on a specific figure.',
     },
     {
       q: 'How many kWh is 5,000 naira?',
-      a: 'It depends on your band. Using this calculator\'s method (amount less 7.5% VAT, divided by the tariff), ₦5,000 is about 22 kWh at ₦209.50/kWh and about 70 kWh at ₦66/kWh.',
+      a: 'It depends on your band. Using this calculator\'s method (amount less 7.5% VAT, divided by the tariff), ₦5,000 is about 21 kWh at ₦225/kWh and about 70 kWh at ₦66/kWh.',
     },
     {
       q: 'What is one unit of electricity in Nigeria?',
@@ -82,7 +82,7 @@ Use the units mode when you want to budget. Enter the kWh you expect to use in a
     },
     {
       q: 'How much is electricity per unit in Nigeria?',
-      a: 'It depends on your tariff band: Band A pays the highest rate (about ₦209.50/kWh), while Bands B to E pay lower subsidised rates. Rates are set by NERC orders and vary slightly by DisCo.',
+      a: 'It depends on your tariff band: Band A pays the highest rate (about ₦225/kWh), while Bands B to E pay lower subsidised rates. Rates are set by NERC orders and vary slightly by DisCo.',
     },
     {
       q: 'Why does my token give fewer units than the calculator shows?',

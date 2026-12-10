@@ -26,7 +26,7 @@ Nigerian electricity customers are grouped into five bands, A to E, by how many 
 
 ## What each band costs
 
-Band A is about ₦209.50 per kWh before VAT in the national tariff. Bands B to E sit at lower, subsidised rates that were frozen at each distribution company's own rates, so the exact naira figure differs between DisCos. Published figures for Band B range from about ₦62 to ₦71 per kWh, with Bands C to E generally between about ₦36 and ₦57. Because sources disagree, the calculator lets you type in the rate shown on your own vending receipt or DisCo notice.
+Band A is about ₦225 per kWh before VAT on most DisCos, with Eko and Ikeja a little lower (about ₦209.50 and ₦206.80). Bands B to E sit at lower, subsidised rates, which the calculator starts at about ₦66, ₦50, ₦50 and ₦48 per kWh, matching the electricity units calculator. The exact figure differs between DisCos, so type in the rate shown on your own vending receipt or DisCo notice.
 
 ## Are you over-banded?
 
@@ -57,7 +57,7 @@ Gather your outage log, compare it with the band minimum, and take the evidence 
   ],
   key_takeaways: [
     "Minimum daily supply is 20 hours for Band A, 16 for B, 12 for C, 8 for D and 4 for E.",
-    "Band A is about ₦209.50 per kWh; Bands B to E differ by DisCo.",
+    "Band A is about ₦225 per kWh on most DisCos; Bands B to E differ by DisCo.",
     "If your supply is below your band's minimum, you may be over-banded.",
   ],
   methodology: "Band hours follow the NERC service-based tariff. The checker compares your average daily supply with each band minimum and estimates the monthly saving at the rates you enter, including 7.5% VAT.",
@@ -71,7 +71,7 @@ Gather your outage log, compare it with the band minimum, and take the evidence 
     },
     {
       q: 'How much is Band A per unit?',
-      a: 'About ₦209.50 per kWh before VAT in the national tariff. A few DisCos apply their own approved rate, so check your vending receipt.',
+      a: 'About ₦225 per kWh before VAT on most DisCos. Eko and Ikeja apply slightly lower approved rates (about ₦209.50 and ₦206.80), so check your vending receipt.',
     },
     {
       q: 'Why do Bands B to E cost different amounts on different DisCos?',

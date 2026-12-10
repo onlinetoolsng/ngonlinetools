@@ -8,7 +8,7 @@ import { Card, Field, Select, Stat, Note, toNum, fmt } from './shared/ui';
  * Minimum daily supply per band follows NERC's service-based tariff:
  * A 20h, B 16h, C 12h, D 8h, E 4h. Naira rates differ by DisCo, so they are
  * editable; the defaults are indicative only (Band A national reference
- * 209.50, Bands B to E vary by DisCo).
+ * 225 on most DisCos, matching the electricity units calculator).
  */
 
 type Band = 'A' | 'B' | 'C' | 'D' | 'E';
@@ -19,7 +19,7 @@ const BANDS: { band: Band; hours: number }[] = [
   { band: 'D', hours: 8 },
   { band: 'E', hours: 4 },
 ];
-const DEFAULT_RATES: Record<Band, string> = { A: '209.5', B: '63', C: '50', D: '43', E: '40' };
+const DEFAULT_RATES: Record<Band, string> = { A: '225', B: '66', C: '50', D: '50', E: '48' };
 
 function bandForHours(h: number): Band | null {
   const hit = BANDS.find((b) => h >= b.hours);
@@ -93,8 +93,7 @@ export default function NigeriaDiscoTariffBandLookup({ locale }: { locale: strin
           </tbody>
         </table>
         <Note>
-          Minimum hours follow the NERC service-based tariff. Band A is about ₦209.50 per kWh nationally; Bands B to E are frozen at each
-          DisCo&apos;s own rates, so they differ between DisCos. The defaults here are indicative. Check your DisCo&apos;s tariff notice or your vending
+          Minimum hours follow the NERC service-based tariff. Band A is about ₦225 per kWh on most DisCos (Eko and Ikeja are a little lower), and Bands B to E follow each DisCo&apos;s own rates. The defaults here match the electricity units calculator and are indicative. Check your DisCo&apos;s tariff notice or your vending
           receipt, and raise band disputes with your DisCo or the NERC office in your state.
         </Note>
       </Card>
