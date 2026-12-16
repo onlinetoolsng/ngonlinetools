@@ -32,7 +32,21 @@ If you are planning a wedding across borders, use the converter to see a budget 
 
 ## A note on amounts
 
-The tool does not say what bride price should be. Amounts are agreed between the families, differ widely, and are not a norm.`,
+The tool does not say what bride price should be. Amounts are agreed between the families, differ widely, and are not a norm.
+
+## Lobola and dowry: what is the difference?
+
+Lobola goes from the groom's family to the bride's family. Dowry, in its strict sense, goes with the bride from her family. Other names for bride price include bridewealth, lobola, ruracio and mahari.
+
+## How much are 1, 10 or 11 cows for lobola?
+
+Using an illustrative value of R15,000 per cow (families agree their own figure):
+
+| Cows | Cash value |
+|---|---|
+| 1 | R15,000 |
+| 10 | R150,000 |
+| 11 | R165,000 |`,
   faq: [
     {
       q: 'What is the difference between lobola and dowry?',
@@ -57,6 +71,10 @@ The tool does not say what bride price should be. Amounts are agreed between the
     {
       q: 'Can I convert my bride price budget to another currency?',
       a: 'Yes. Enter the number of cattle, the price per cow and any cash, choose your currency, and the tool shows the total in naira, cedis, shillings, rand and dollars using current mid-market rates.',
+    },
+    {
+      q: 'What is another name for bride price?',
+      a: 'Bride price is also called bridewealth, and by local names such as lobola, ruracio and mahari.',
     },
   ],
 }

@@ -30,7 +30,19 @@ Choose petrol or diesel to work in litres. Choose cooking gas to work in kilogra
 
 ## Estimating a trip
 
-To estimate fuel for a journey, work out the litres you need from your car's consumption and the distance, then enter those litres here to get the cost.`,
+To estimate fuel for a journey, work out the litres you need from your car's consumption and the distance, then enter those litres here to get the cost.
+
+## How much is 10, 25 or 30 litres of fuel?
+
+Cost = litres × today's pump price. The figures below are examples at two prices, for petrol or diesel. Enter your station's price in the calculator for the real figure.
+
+| Litres | At ₦1,000 per litre | At ₦1,500 per litre |
+|---|---|---|
+| 10 | ₦10,000 | ₦15,000 |
+| 11 | ₦11,000 | ₦16,500 |
+| 14 | ₦14,000 | ₦21,000 |
+| 25 | ₦25,000 | ₦37,500 |
+| 30 | ₦30,000 | ₦45,000 |`,
   faq: [
     {
       q: 'How many litres of petrol is ₦10,000?',
@@ -55,6 +67,10 @@ To estimate fuel for a journey, work out the litres you need from your car's con
     {
       q: 'Can I use this for cooking gas?',
       a: 'Yes. Choose cooking gas and enter the price per kilogram to see how many kilograms your money buys or what a refill costs.',
+    },
+    {
+      q: 'How much is 25 litres of fuel in Nigeria?',
+      a: 'Multiply 25 by the pump price. At an example price of ₦1,000 per litre it is ₦25,000; enter your station price in the calculator for the real figure.',
     },
   ],
 }

@@ -38,7 +38,15 @@ Breeding stock prices, feed costs and selling prices vary widely by supplier, lo
 
 ## Risks to plan for
 
-Disease and mortality, dry-season grass shortage, poor-quality breeding stock and fighting between males all reduce output. Lower the survival percentage to test a pessimistic case.`,
+Disease and mortality, dry-season grass shortage, poor-quality breeding stock and fighting between males all reduce output. Lower the survival percentage to test a pessimistic case.
+
+## Grasscutter price in Nigeria
+
+There is no fixed price for a grass cutter animal. It depends on age and weight, whether it is sold as meat or breeding stock, and your location. Ask at least three farms near you for current prices of a mature animal and of a breeding colony, then enter those figures in the calculator.
+
+## Grasscutter farming for beginners
+
+Start with one colony of one male and about four females, set up housing and a feed supply before the animals arrive, and expect the first sales only after about five months of gestation plus the time needed to grow the young.`,
   faq: [
     {
       q: 'How much does it cost to start grasscutter farming in Nigeria?',
@@ -71,6 +79,10 @@ Disease and mortality, dry-season grass shortage, poor-quality breeding stock an
     {
       q: 'Is grasscutter farming profitable?',
       a: 'It can be, but profit depends on your stock cost, survival rate, feed cost and selling price. Test best and worst cases in the calculator before you invest.',
+    },
+    {
+      q: 'How much is a mature grasscutter in Nigeria?',
+      a: 'There is no fixed price. It depends on age, weight, location and whether the animal is sold for meat or breeding, so get quotes from several farms.',
     },
   ],
 }

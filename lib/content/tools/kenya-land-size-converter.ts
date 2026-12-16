@@ -24,7 +24,21 @@ A 50 × 100 ft plot is often advertised as "1/8 acre". A true 1/8 acre is about 
 
 ## How many plots make an acre or a hectare?
 
-An acre (4,046.86 m²) holds about 8.7 plots of 50 × 100 ft, or about 13.6 plots of 40 × 80 ft. A hectare (10,000 m²) holds about 21.5 plots of 50 × 100 ft. Access roads and public utilities reduce the usable number.`,
+An acre (4,046.86 m²) holds about 8.7 plots of 50 × 100 ft, or about 13.6 plots of 40 × 80 ft. A hectare (10,000 m²) holds about 21.5 plots of 50 × 100 ft. Access roads and public utilities reduce the usable number.
+
+## Common Kenya plot sizes in hectares and acres
+
+| Plot (feet) | Square metres | Hectares | Acres |
+|---|---|---|---|
+| 40 × 60 | 223.0 | 0.0223 | 0.055 |
+| 40 × 80 | 297.3 | 0.0297 | 0.073 |
+| 50 × 80 | 371.6 | 0.0372 | 0.092 |
+| 50 × 100 | 464.5 | 0.0465 | 0.115 |
+| 100 × 100 | 929.0 | 0.0929 | 0.230 |
+
+0.08 ha is about 0.198 acres and 0.2 ha is about 0.494 acres. About 8.7 plots of 50 × 100 ft fit in one acre before access roads.
+
+People use "points" differently when describing land, so confirm the hectare figure on the title.`,
   faq: [
     {
       q: 'How many plots make an acre in Kenya?',
@@ -49,6 +63,10 @@ An acre (4,046.86 m²) holds about 8.7 plots of 50 × 100 ft, or about 13.6 plot
     {
       q: 'How big is Kenya in acres and hectares?',
       a: 'Kenya\'s total area is about 580,000 square kilometres, which is about 58 million hectares or roughly 143 million acres.',
+    },
+    {
+      q: 'What is 40 by 80 plot in hectares in Kenya?',
+      a: 'A 40 × 80 ft plot is about 297.3 square metres, which is 0.0297 hectares or about 0.073 acres.',
     },
   ],
 }

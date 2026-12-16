@@ -30,7 +30,19 @@ You can add voluntary contributions to your RSA. They count towards your yearly 
 
 ## Projecting your balance
 
-Enter your current RSA balance, years to retirement, an expected annual return and a yearly pay rise. The calculator compounds contributions monthly and grows them with your salary. Returns are not guaranteed, so test low and high cases. The result is in nominal naira and ignores inflation.`,
+Enter your current RSA balance, years to retirement, an expected annual return and a yearly pay rise. The calculator compounds contributions monthly and grows them with your salary. Returns are not guaranteed, so test low and high cases. The result is in nominal naira and ignores inflation.
+
+## RSA registration: how to open a Retirement Savings Account
+
+1. Choose a Pension Fund Administrator (PFA) licensed by PenCom.
+2. Complete the PFA's registration form, online or at a branch, with your NIN and employment details.
+3. Receive your RSA PIN (your pension account number) and give it to your employer.
+
+## RSA benefits for employees in Nigeria
+
+- Your employer adds at least 10% to your own 8%.
+- Pension contributions reduce the income on which PAYE is charged.
+- The account stays with you when you change jobs.`,
   faq: [
     {
       q: 'How much is the RSA contribution in Nigeria?',
@@ -55,6 +67,10 @@ Enter your current RSA balance, years to retirement, an expected annual return a
     {
       q: 'Who pays the employer part of the RSA?',
       a: 'Your employer pays its share on top of your salary, at least 10% of your monthly emoluments, directly to your RSA through your PFA.',
+    },
+    {
+      q: 'How do I register for an RSA in Nigeria?',
+      a: 'Choose a PenCom-licensed Pension Fund Administrator, submit its form with your NIN and employment details, and give the RSA PIN you receive to your employer.',
     },
   ],
 }

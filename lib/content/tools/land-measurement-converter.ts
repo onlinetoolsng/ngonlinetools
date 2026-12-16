@@ -32,7 +32,35 @@ Plot sizes are not set by law. They vary by state, estate and developer. The two
 | 1 hectare (10,000 m²) | about 14.95 | about 21.53 |
 | 750 m² | about 1.12 | about 1.61 |
 
-These are gross figures. Roads, drainage and setbacks in an estate layout usually reduce the number of usable plots.`,
+These are gross figures. Roads, drainage and setbacks in an estate layout usually reduce the number of usable plots.
+
+## Half plots, quarter plots and plot size in metres
+
+| Plot | In metres | Half plot | Quarter plot |
+|---|---|---|---|
+| 60 × 120 ft | 18.29 × 36.58 m | 60 × 60 ft (334.5 m²) | 30 × 60 ft (167.2 m²) |
+| 50 × 100 ft | 15.24 × 30.48 m | 50 × 50 ft (232.3 m²) | 25 × 50 ft (116.1 m²) |
+
+A 70 × 100 ft plot is 650.3 m², or 0.1607 acres.
+
+## Square metres to plots
+
+| Area | 60 × 120 ft plots | 50 × 100 ft plots |
+|---|---|---|
+| 1,000 sqm to plot | 1.50 | 2.15 |
+| 2,000 sqm to plot | 2.99 | 4.31 |
+| 3,000 sqm to plot | 4.48 | 6.46 |
+
+## Acres to plots
+
+| Acres | Square metres | 60 × 120 ft plots | 50 × 100 ft plots |
+|---|---|---|---|
+| 1/8 acre (0.0506 ha) | 505.9 | 0.76 | 1.09 |
+| 0.16 acre | 647.5 | 0.97 | 1.39 |
+| 0.18 acre | 728.4 | 1.09 | 1.57 |
+| Quarter acre (0.1012 ha) | 1,011.7 | 1.51 | 2.18 |
+| 2 acres | 8,093.7 | 12.1 | 17.4 |
+| 4 acres | 16,187.4 | 24.2 | 34.8 |`,
   faq: [
     {
       q: 'How many plots make an acre in Nigeria?',
@@ -65,6 +93,14 @@ These are gross figures. Roads, drainage and setbacks in an estate layout usuall
     {
       q: 'What is the size of a plot of land in Nigeria?',
       a: 'There is no single legal size. A full plot is commonly 60 × 120 ft (about 669 m²) in Lagos and 50 × 100 ft (about 465 m²) in many other places. Always confirm the dimensions on the survey plan.',
+    },
+    {
+      q: 'How many acres make a plot of land?',
+      a: 'A plot is less than one acre. A 60 × 120 ft plot is about 0.165 acres and a 50 × 100 ft plot is about 0.115 acres.',
+    },
+    {
+      q: 'How many acres are 4 plots of land?',
+      a: 'Four 60 × 120 ft plots are about 0.66 acres. Four 50 × 100 ft plots are about 0.46 acres.',
     },
   ],
 }

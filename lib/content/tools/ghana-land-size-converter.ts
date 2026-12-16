@@ -22,7 +22,18 @@ A standard residential plot in Accra and much of southern Ghana is 70 ft × 100 
 
 ## How many plots make an acre in Ghana?
 
-An acre is 4,046.86 m². That is about 6.2 standard plots (70 × 100 ft), about 12.4 half plots or about 24.9 quarter plots. A hectare is about 15.4 standard plots. Roads and drainage in a layout reduce the number of usable plots.`,
+An acre is 4,046.86 m². That is about 6.2 standard plots (70 × 100 ft), about 12.4 half plots or about 24.9 quarter plots. A hectare is about 15.4 standard plots. Roads and drainage in a layout reduce the number of usable plots.
+
+## Ghana plot sizes in metres and acres
+
+A 70 × 100 ft plot measures about 21.34 m × 30.48 m. Eight such plots come to about 1.29 acres (5,202 m²), before roads and drains.
+
+| Number of standard plots | Acres |
+|---|---|
+| 1 | 0.16 |
+| 2 | 0.32 |
+| 4 | 0.64 |
+| 8 | 1.29 |`,
   faq: [
     {
       q: 'How many plots make an acre in Ghana?',
@@ -47,6 +58,14 @@ An acre is 4,046.86 m². That is about 6.2 standard plots (70 × 100 ft), about 
     {
       q: 'How many plots make a hectare in Ghana?',
       a: 'A hectare is 10,000 square metres, which is about 15.4 standard plots of 70 × 100 ft.',
+    },
+    {
+      q: 'How many acres are 8 plots of land in Ghana?',
+      a: 'Eight standard 70 × 100 ft plots are about 1.29 acres, or 5,202 square metres.',
+    },
+    {
+      q: 'How is land measured in Ghana?',
+      a: 'Residential land is usually sold by the plot, with dimensions in feet, while larger and farm land is usually quoted in acres. Confirm the exact size on the site plan.',
     },
   ],
 }

@@ -27,7 +27,27 @@ On a prepaid meter one "unit" is one kilowatt-hour (kWh). The token you receive 
 
 ## Which band are you on?
 
-Nigeria's service-based tariff groups feeders into Bands A to E by the hours of supply they get each day. Band A (about 20 hours or more) pays the highest, cost-reflective rate. Bands B to E pay lower, subsidised rates. Your band is shown on your DisCo app, your bill or your feeder notice. If you are unsure, ask your DisCo's customer care. Tariff orders change, so treat any table as indicative and check your DisCo's latest order.`,
+Nigeria's service-based tariff groups feeders into Bands A to E by the hours of supply they get each day. Band A (about 20 hours or more) pays the highest, cost-reflective rate. Bands B to E pay lower, subsidised rates. Your band is shown on your DisCo app, your bill or your feeder notice. If you are unsure, ask your DisCo's customer care. Tariff orders change, so treat any table as indicative and check your DisCo's latest order.
+
+## How many units is ₦1,000 to ₦6,000 on a prepaid meter?
+
+| Amount paid | Band A (about ₦209.50/kWh) | Band B (about ₦66/kWh) |
+|---|---|---|
+| ₦1,000 | 4.4 kWh | 14.1 kWh |
+| ₦3,000 | 13.3 kWh | 42.3 kWh |
+| ₦4,000 | 17.8 kWh | 56.4 kWh |
+| ₦6,000 | 26.6 kWh | 84.6 kWh |
+
+## How much do 10, 20 or 50 units of electricity cost?
+
+| Units (kWh) | Band A, with VAT | Band B, with VAT |
+|---|---|---|
+| 10 units | ₦2,252 | ₦710 |
+| 20 units | ₦4,504 | ₦1,419 |
+| 22 units | ₦4,955 | ₦1,561 |
+| 50 units | ₦11,261 | ₦3,548 |
+
+These use the same example rates as above. For your own DisCo, including IBEDC and others, select it in the calculator.`,
   faq: [
     {
       q: 'How many units of electricity will ₦5,000 buy on a prepaid meter?',
@@ -60,6 +80,14 @@ Nigeria's service-based tariff groups feeders into Bands A to E by the hours of 
     {
       q: 'Does this calculator work for both prepaid and postpaid meters?',
       a: 'Yes. Use the amount mode to see units for a prepaid top-up, or the units mode to estimate the cost of a given consumption on a postpaid bill, including VAT and an optional fixed charge.',
+    },
+    {
+      q: 'How much is 20 units of electricity in Nigeria?',
+      a: 'With 7.5% VAT, 20 units cost about ₦4,504 at a Band A rate of ₦209.50/kWh, or about ₦1,419 at a Band B rate of ₦66/kWh.',
+    },
+    {
+      q: 'How many units is ₦1,000 on a prepaid meter?',
+      a: 'About 4.4 units on Band A and about 14.1 units on Band B, using the example rates of ₦209.50 and ₦66 per kWh after VAT.',
     },
   ],
 }
