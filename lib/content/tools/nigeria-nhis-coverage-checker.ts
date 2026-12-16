@@ -38,7 +38,11 @@ Selected surgical procedures are covered, but not every operation is. For a spec
 
 ## Always confirm
 
-Benefit packages vary by scheme (formal sector, informal sector, vulnerable groups and state schemes), and they are revised. Your HMO's current list is the authority.`,
+Benefit packages vary by scheme (formal sector, informal sector, vulnerable groups and state schemes), and they are revised. Your HMO's current list is the authority.
+
+## NHIS price list and benefits package
+
+Before treatment, ask your HMO whether the service, such as dental care or fibroid surgery, is covered on your plan, whether it needs pre-authorisation and what you will pay yourself.`,
   faq: [
     {
       q: 'Does NHIS cover dental treatment in Nigeria?',
@@ -71,6 +75,10 @@ Benefit packages vary by scheme (formal sector, informal sector, vulnerable grou
     {
       q: 'Who do I ask to confirm my cover?',
       a: 'Your HMO or the NHIA. Benefits differ between plans, so ask them for your plan\'s current benefit list.',
+    },
+    {
+      q: 'Does NHIS cover dental care or fibroid surgery?',
+      a: 'Coverage depends on the benefit package and conditions of your plan. Confirm with your HMO before treatment.',
     },
   ],
 }

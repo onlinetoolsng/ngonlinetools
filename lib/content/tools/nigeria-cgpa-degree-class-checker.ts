@@ -33,7 +33,11 @@ Use the planner: enter the credit units you have completed, the units remaining 
 
 ## 4.0 scale institutions
 
-Some institutions use a 4.0 scale. Class boundaries differ between schools, so the 4.0 view here is an approximation scaled from the 5.0 bands. Confirm with your department or student handbook.`,
+Some institutions use a 4.0 scale. Class boundaries differ between schools, so the 4.0 view here is an approximation scaled from the 5.0 bands. Confirm with your department or student handbook.
+
+## What class is a 4.0, 2.87 or 2.0 CGPA?
+
+The meaning depends on your school’s scale. On the common 5-point scale, 4.0 is Second Class Upper, 2.91 and 2.87 are Second Class Lower and 2.0 is Third Class. On a 4-point scale, 4.0 is the highest possible CGPA.`,
   faq: [
     {
       q: 'What class is a 3.44 CGPA in Nigeria?',
@@ -62,6 +66,10 @@ Some institutions use a 4.0 scale. Class boundaries differ between schools, so t
     {
       q: 'Does this tool work for the 4.0 grading scale?',
       a: 'It offers an approximate 4.0 view by scaling the 5.0 bands. Class boundaries on a 4.0 scale are set by each institution, so check your handbook.',
+    },
+    {
+      q: 'Is 4.0 a First Class CGPA?',
+      a: 'Not on the common 5-point scale, where it falls in Second Class Upper. On a 4-point scale it is the maximum.',
     },
   ],
 }

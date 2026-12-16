@@ -30,7 +30,11 @@ Choose a tradition, then enter the quantity and the price you expect for each it
 
 ## Remember
 
-No prices are pre-filled, because amounts differ widely between families. The final list is settled by the elders of both families, so treat this as a planning aid.`,
+No prices are pre-filled, because amounts differ widely between families. The final list is settled by the elders of both families, so treat this as a planning aid.
+
+## Bride price list and traditional marriage list
+
+Start from the list the bride’s family gives you, enter each item with its current price, and the calculator totals the bride price and other marriage items. Lists differ between families and communities, including Ghana’s Akan traditional marriage lists.`,
   faq: [
     {
       q: 'What is on an Igbo bride price list?',
@@ -55,6 +59,10 @@ No prices are pre-filled, because amounts differ widely between families. The fi
     {
       q: 'Can I share the list with my family?',
       a: 'Yes. The copy button puts the items, quantities, prices and total on your clipboard so you can paste them into a message.',
+    },
+    {
+      q: 'What is on a bride price list?',
+      a: 'It usually includes a bride price amount, drinks, clothing and gifts for family members. The family sets the exact items.',
     },
   ],
 }

@@ -42,7 +42,11 @@ Per year of validity the two booklets cost the same in naira (₦20,000 a year).
 
 ## Before you pay
 
-Fees and procedures change. Always confirm the current amount on the official NIS passport portal before you make a payment.`,
+Fees and procedures change. Always confirm the current amount on the official NIS passport portal before you make a payment.
+
+## Nigeria Immigration Service passport renewal
+
+To renew a Nigerian passport, apply on the official Nigeria Immigration Service portal, pay the fee, then attend your capture appointment. The calculator helps you estimate the cost first.`,
   faq: [
     {
       q: 'How much is passport renewal in Nigeria in 2026?',
@@ -75,6 +79,10 @@ Fees and procedures change. Always confirm the current amount on the official NI
     {
       q: 'Where do I apply for a passport renewal?',
       a: 'Applications start on the official NIS passport portal. Check the portal for the latest steps, requirements and fees before paying.',
+    },
+    {
+      q: 'How do I renew a Nigerian passport?',
+      a: 'Apply through the Nigeria Immigration Service portal, pay online and attend the appointment with your documents.',
     },
   ],
 }

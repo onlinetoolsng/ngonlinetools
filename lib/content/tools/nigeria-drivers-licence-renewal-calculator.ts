@@ -36,7 +36,11 @@ Your NIN, a valid ID and passport photographs. Check the portal for the current 
 
 ## Avoid touts
 
-Only pay with the portal's payment reference. Fees can change, so check the amount on the portal before you pay.`,
+Only pay with the portal's payment reference. Fees can change, so check the amount on the portal before you pay.
+
+## How to renew a driver’s licence in Nigeria
+
+Apply for renewal online through the official driver’s licence portal, pay the fee, then complete capture at a licensing centre. Keep your renewal slip as proof while the card is being produced.`,
   faq: [
     {
       q: "How much is driver's licence renewal in Nigeria?",
@@ -61,6 +65,10 @@ Only pay with the portal's payment reference. Fees can change, so check the amou
     {
       q: 'Can the fees change?',
       a: 'Yes. FRSC says fees can change from time to time, so check the amount on the portal before you pay.',
+    },
+    {
+      q: 'What do I need to renew my driver’s licence?',
+      a: 'Your old or expired licence, the payment receipt and any identification the licensing centre asks for.',
     },
   ],
 }

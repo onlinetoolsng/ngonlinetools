@@ -32,7 +32,11 @@ A 2026 study puts average productivity at around 400 kg per hectare. Well-manage
 
 ## What to keep in mind
 
-The calculator does not model the years before young trees bear, hired labour peaks, price changes through the season or deductions. Use your own records for the costs.`,
+The calculator does not model the years before young trees bear, hired labour peaks, price changes through the season or deductions. Use your own records for the costs.
+
+## Cocoa yield, production costs and profit per acre
+
+Profit per acre = (bags per acre × price per bag) − production costs per acre. Enter your own yield and costs, because yield varies with tree age, farm care, disease and weather.`,
   faq: [
     {
       q: 'What is the cocoa producer price in Ghana for 2026/27?',
@@ -57,6 +61,10 @@ The calculator does not model the years before young trees bear, hired labour pe
     {
       q: 'How many hectares is one acre?',
       a: 'One acre is about 0.4047 hectares.',
+    },
+    {
+      q: 'How do I work out cocoa farming profit per acre?',
+      a: 'Multiply bags harvested per acre by the price per bag, then subtract your costs per acre.',
     },
   ],
 }

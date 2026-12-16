@@ -36,7 +36,11 @@ If you do not yet have taxable income but need a PIN, KRA allows a PIN without o
 
 ## Non-residents
 
-Non-residents receive an acknowledgement receipt and take it, with their documents, to a KRA iTax office to complete registration.`,
+Non-residents receive an acknowledgement receipt and take it, with their documents, to a KRA iTax office to complete registration.
+
+## How to get your KRA PIN certificate online
+
+Register on the KRA iTax portal with your identification and contact details. Once registration is approved, download or print the PIN certificate from iTax.`,
   faq: [
     {
       q: 'What do I need to get a KRA PIN?',
@@ -65,6 +69,10 @@ Non-residents receive an acknowledgement receipt and take it, with their documen
     {
       q: 'What can I do if I lose my KRA PIN certificate?',
       a: 'If you can log in to iTax, use the registration tab to reprint your PIN certificate. You can also contact the KRA call centre.',
+    },
+    {
+      q: 'How do I generate a KRA PIN certificate?',
+      a: 'Log in to iTax and use the option to reprint your PIN certificate.',
     },
   ],
 }

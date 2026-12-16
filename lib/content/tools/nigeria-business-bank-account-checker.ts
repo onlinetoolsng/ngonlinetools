@@ -36,7 +36,11 @@ Most banks want CAC registration first. Registering the business is usually the 
 
 ## Compare before you choose
 
-Ask each bank about the opening deposit, monthly charges, transfer fees, cards and POS options. These differ between banks and change often.`,
+Ask each bank about the opening deposit, monthly charges, transfer fees, cards and POS options. These differ between banks and change often.
+
+## Requirements to open a business bank account in Nigeria
+
+Banks commonly ask for CAC registration documents, a tax identification number, identification and BVN for signatories, proof of address and, for companies, a board resolution. Requirements differ by bank, including for small business and cheque accounts.`,
   faq: [
     {
       q: 'What do I need to open a business account in Nigeria?',
@@ -61,6 +65,10 @@ Ask each bank about the opening deposit, monthly charges, transfer fees, cards a
     {
       q: 'Which bank is best for a small business?',
       a: 'Compare opening deposits, monthly charges, transfer fees and POS or card options, because these differ and change often. The checker lists the documents, not bank prices.',
+    },
+    {
+      q: 'Can I open a business account online?',
+      a: 'Some banks let you start online, but may still ask for documents or verification before the account is fully active.',
     },
   ],
 }
