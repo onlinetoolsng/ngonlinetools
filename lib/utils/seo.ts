@@ -60,7 +60,7 @@ export async function generateCategoryMetadata(
   })
 
   return {
-    title: `${t('name')} Calculators & Guides | ToolBase`,
+    title: t.has('seoTitle') ? t('seoTitle') : `${t('name')} Calculators & Guides | ToolBase`,
     description: t('description'),
     alternates: {
       canonical: `${BASE_URL}/tools/${categorySlug}`,
