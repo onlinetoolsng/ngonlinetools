@@ -68,6 +68,10 @@ Litres needed = distance ÷ km per litre. Cost = litres × pump price. Enter the
       q: 'How can I measure my car\'s real fuel economy?',
       a: 'Fill the tank, reset the trip meter, drive as usual, refill and note the litres added. Distance divided by litres is your km per litre.',
     },
+    {
+      q: 'How much fuel does a Toyota Corolla or Hyundai Elantra use?',
+      a: 'It depends on engine size, model year, traffic and maintenance. Use the model figure as an estimate.',
+    },
   ],
 }
 

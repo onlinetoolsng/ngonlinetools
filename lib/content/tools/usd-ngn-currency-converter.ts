@@ -52,6 +52,10 @@ US dollar, naira, pound sterling, euro, Ghanaian cedi, Kenyan shilling, South Af
       q: 'What if the live rate does not load?',
       a: 'Enter a rate manually in the field that appears and the converter will use it.',
     },
+    {
+      q: 'Which dollar rate does the converter use?',
+      a: 'Check the rate shown and its date. Bank, official and parallel market rates can differ.',
+    },
   ],
 }
 

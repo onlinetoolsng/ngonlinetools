@@ -54,6 +54,10 @@ Waiting periods, pre-existing condition rules, exclusions, network hospitals, sp
       q: 'Does the calculator use real premiums?',
       a: 'No. It uses the premiums and benefits you enter from your quotes, so the comparison reflects your real options.',
     },
+    {
+      q: 'What is the difference between a hospital plan and medical aid?',
+      a: 'A hospital plan mainly covers in-hospital care. Comprehensive medical aid also covers some day-to-day costs.',
+    },
   ],
 }
 

@@ -62,6 +62,10 @@ Fees, share capital requirements and filing duties change. Check them with the r
       q: 'Do I need a limited company to open a business bank account?',
       a: 'Not always. Banks accept registered business names as well as companies, but their document requirements differ. Ask your bank.',
     },
+    {
+      q: 'How much does it cost to register a sole proprietorship?',
+      a: 'In Nigeria it is registered as a business name with CAC. Check the current CAC fee before paying.',
+    },
   ],
 }
 

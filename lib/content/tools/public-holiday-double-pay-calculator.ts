@@ -65,6 +65,10 @@ Some employers agree a replacement day off instead of cash. Check your contract 
       q: 'Does the Order apply to all employees?',
       a: 'It covers certain categories of employees, and contracts or collective agreements can give more. Check your own terms.',
     },
+    {
+      q: 'What is double pay on a holiday?',
+      a: 'It means paying twice the normal rate for work on a public holiday. Whether you are entitled depends on your law, contract or company policy.',
+    },
   ],
 }
 

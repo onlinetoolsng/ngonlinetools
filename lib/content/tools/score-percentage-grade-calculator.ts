@@ -50,6 +50,10 @@ The tool shows a letter grade using a common Nigerian university scale: A from 7
       q: 'What if my weights do not add up to 100%?',
       a: 'The calculator scales the result by the total weight you entered, and shows a warning so you can correct the weights.',
     },
+    {
+      q: 'What is the 5 point grading system?',
+      a: 'A is 5, B is 4, C is 3, D is 2, E is 1 and F is 0 points. Score bands vary by school.',
+    },
   ],
 }
 

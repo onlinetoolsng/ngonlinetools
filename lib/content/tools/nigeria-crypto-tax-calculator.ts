@@ -65,6 +65,10 @@ Companies are taxed differently. Valuing swaps, airdrops and staking income, and
       q: 'Are NFTs and tokens taxed the same way?',
       a: 'The Act covers crypto assets, utility tokens, security tokens and NFTs as digital assets. Get advice on how to value your specific transactions.',
     },
+    {
+      q: 'What crypto tax records should I keep in Nigeria?',
+      a: 'Keep the date, naira value, fees and counterparty or platform for each purchase, sale and swap.',
+    },
   ],
 }
 

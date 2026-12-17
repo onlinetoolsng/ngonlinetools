@@ -67,6 +67,10 @@ NSFAS 2027 applications closed on 31 October 2026. Check the official NSFAS webs
       q: 'When do NSFAS applications close?',
       a: 'The 2027 applications closed on 31 October 2026. Check the official NSFAS site for the next window or any extension.',
     },
+    {
+      q: 'How do I apply for NSFAS?',
+      a: 'Apply online through the official myNSFAS portal during the application window, and check NSFAS for the closing date.',
+    },
   ],
 }
 

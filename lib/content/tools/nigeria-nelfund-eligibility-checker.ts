@@ -68,6 +68,10 @@ Check that your school has uploaded your details and that your NIN, BVN and JAMB
       q: 'Why is my NELFUND application pending?',
       a: 'Common causes are your school not having uploaded your details or mismatches between your NIN, BVN and JAMB records. Contact your school registry and check that the details match.',
     },
+    {
+      q: 'What is the NELFUND interest rate?',
+      a: 'NELFUND student loans are interest-free.',
+    },
   ],
 }
 

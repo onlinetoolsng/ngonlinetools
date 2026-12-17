@@ -60,6 +60,10 @@ Employers may deduct tax on a bonus in the month it is paid. The year-end amount
       q: 'Why does my payslip show a different tax on the bonus?',
       a: 'Employers may withhold tax on a bonus differently in the month it is paid. The year-end liability is what the calculator estimates.',
     },
+    {
+      q: 'How are annual bonuses taxed?',
+      a: 'A bonus is part of employment income, so it is added to your other pay and taxed under PAYE.',
+    },
   ],
 }
 

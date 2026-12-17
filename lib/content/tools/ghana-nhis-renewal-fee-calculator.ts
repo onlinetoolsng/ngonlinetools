@@ -69,6 +69,10 @@ Enter how many people in your household fall into each group, then add the premi
       q: 'What happens if my NHIS expires?',
       a: 'Defaulters must wait a month before accessing care again, except pregnant women, children under five and people aged 70 and above.',
     },
+    {
+      q: 'How much is NHIS renewal in Ghana?',
+      a: 'It depends on your age group and membership category. Some groups are exempt from the premium.',
+    },
   ],
 }
 

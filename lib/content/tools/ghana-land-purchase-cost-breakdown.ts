@@ -66,6 +66,10 @@ Do an official Lands Commission search before paying, use a licensed lawyer, and
       q: 'Why do I need an official land search?',
       a: 'It confirms who the registered owner is and whether the land is free of disputes, before you pay.',
     },
+    {
+      q: 'What goes into the cost of land registration in Ghana?',
+      a: 'Search fees, site plan, stamp duty, registration fees and legal charges. Confirm current fees with the Lands Commission.',
+    },
   ],
 }
 

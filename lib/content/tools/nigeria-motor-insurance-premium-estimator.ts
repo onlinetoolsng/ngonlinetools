@@ -67,6 +67,10 @@ Verify any policy on the Nigeria Insurance Industry Database (NIID) with your pl
       q: 'What is the third party rate for a motorcycle?',
       a: '₦3,000 with a ₦1 million third party property damage limit.',
     },
+    {
+      q: 'Is this an insurance quote?',
+      a: 'No. It is an estimate of the premium. Ask a licensed insurer for a quote.',
+    },
   ],
 }
 

@@ -51,6 +51,10 @@ Truck purchase or finance, insurance, depreciation, tax and delays. Add a buffer
       q: 'Does the calculator include truck depreciation?',
       a: 'No. Add a buffer for depreciation, insurance, finance and tax when deciding on a freight rate.',
     },
+    {
+      q: 'How do I work out truck fuel cost?',
+      a: "Divide the trip distance by the truck's kilometres per litre and multiply by the diesel price.",
+    },
   ],
 }
 

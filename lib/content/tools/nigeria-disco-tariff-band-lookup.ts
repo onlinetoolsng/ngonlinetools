@@ -58,6 +58,10 @@ Check your feeder's band on your DisCo app or notice, keep a log of outage hours
       q: 'Is VAT added to electricity per-unit rates?',
       a: 'Published per-kWh band rates are normally quoted before VAT, and VAT of 7.5% applies on top. The checker adds VAT to its estimated saving.',
     },
+    {
+      q: 'How many hours of light does Band B get?',
+      a: 'Band B is set at a minimum of 16 hours of supply a day.',
+    },
   ],
 }
 

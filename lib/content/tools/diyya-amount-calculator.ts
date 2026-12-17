@@ -56,6 +56,10 @@ Diyya is decided under Islamic law and, where it applies, the law of the state a
       q: 'Is this calculator a legal or religious ruling?',
       a: 'No. It only converts classical measures to naira at the prices you enter. Consult a qualified scholar or lawyer for any real case.',
     },
+    {
+      q: 'How much is diyya in naira?',
+      a: 'Diyya is measured against classical standards such as gold or camels, so the naira value changes with prices. Consult a qualified scholar or Sharia court for a real case.',
+    },
   ],
 }
 

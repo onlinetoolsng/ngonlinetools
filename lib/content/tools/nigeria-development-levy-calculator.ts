@@ -59,6 +59,10 @@ The development levy is in addition to company income tax. Use a tax adviser to 
       q: 'When did the development levy start?',
       a: 'The Nigeria Tax Act 2025 took effect on 1 January 2026.',
     },
+    {
+      q: 'What does development levy mean?',
+      a: 'Under the 2025 tax reform it is a 4% levy on the assessable profits of companies that are not exempt. It differs from the small development levy a state may charge individuals.',
+    },
   ],
 }
 

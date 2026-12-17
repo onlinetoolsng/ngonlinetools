@@ -49,6 +49,10 @@ Enter your monthly basic salary and gross pay and the number of years you expect
       q: 'What is NHF used for?',
       a: 'It funds the Federal Mortgage Bank of Nigeria\'s housing loans, and contributors can apply for NHF mortgages.',
     },
+    {
+      q: 'What is the meaning of NHF?',
+      a: 'NHF is the National Housing Fund, a contributory scheme that supports mortgage lending.',
+    },
   ],
 }
 

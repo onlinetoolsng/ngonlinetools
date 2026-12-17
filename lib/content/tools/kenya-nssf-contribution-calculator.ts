@@ -75,6 +75,10 @@ Tier II may be directed to an approved private pension scheme, with approval fro
       q: 'Can Tier II be contracted out?',
       a: 'Yes, to an approved private scheme with the Retirement Benefits Authority\'s approval. Tier I must still be remitted to NSSF.',
     },
+    {
+      q: 'What do NSSF Tier I and Tier II mean?',
+      a: 'Tier I is the contribution on earnings up to the lower earnings limit. Tier II is on earnings between the lower and upper limits.',
+    },
   ],
 }
 

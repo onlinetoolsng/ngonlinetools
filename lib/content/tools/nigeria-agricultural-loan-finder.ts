@@ -62,6 +62,10 @@ Programme rules, interest rates and availability change. Never pay anyone to pro
       q: 'Should I pay an agent to get a government loan?',
       a: 'No. Apply directly through the institution and be wary of anyone who asks for a fee to process a government loan.',
     },
+    {
+      q: 'What does the Bank of Agriculture ask for in a loan application?',
+      a: 'Commonly identification, a farm plan and security or guarantors. Confirm the current list with the bank.',
+    },
   ],
 }
 

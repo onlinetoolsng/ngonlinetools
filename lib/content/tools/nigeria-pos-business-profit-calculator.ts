@@ -48,6 +48,10 @@ The profit per transaction is thin, so a small change in the provider's rate or 
       q: 'What float do I need for a POS business?',
       a: 'It depends on the size of your withdrawals and how quickly you can rebalance. Enter your float to see the monthly return on that capital.',
     },
+    {
+      q: 'How much do I need to start a POS business?',
+      a: 'Budget for the terminal, float, rent, power and registration. Enter your own figures.',
+    },
   ],
 }
 

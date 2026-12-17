@@ -54,6 +54,10 @@ These figures are before VAT, overheads such as rent and staff, discounts and ta
       q: 'Is a 50% markup the same as a 50% margin?',
       a: 'No. A 50% markup on cost gives a margin of 33.3%. To earn a 50% margin you need a 100% markup.',
     },
+    {
+      q: 'What is profit margin?',
+      a: 'Profit divided by selling price, as a percentage. Markup is profit divided by cost.',
+    },
   ],
 }
 

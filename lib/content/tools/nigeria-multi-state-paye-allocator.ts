@@ -52,6 +52,10 @@ The tool does not apply rent relief, NHF, life insurance or other reliefs, so an
       q: 'Can I use this for monthly remittance returns?',
       a: 'Use it as a planning and cross-check tool. File using the figures from your payroll system and each state\'s own forms.',
     },
+    {
+      q: 'How does multi-state PAYE filing work in Nigeria?',
+      a: 'PAYE goes to the state where each employee is resident, so employers with staff in several states file with each.',
+    },
   ],
 }
 

@@ -65,6 +65,10 @@ Wear and tear, insurance, depreciation, the risk of breakdowns and your own time
       q: 'Does the estimate include car wear and tear?',
       a: 'No. It covers fuel, tolls and the costs you enter. Depreciation, insurance and maintenance are extra.',
     },
+    {
+      q: 'Are these transport fares exact?',
+      a: 'No. Fares such as Abuja to Lagos change with fuel prices, operator and season.',
+    },
   ],
 }
 

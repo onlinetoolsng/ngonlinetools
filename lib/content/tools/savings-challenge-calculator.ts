@@ -47,6 +47,10 @@ Pick an amount you can keep up. The 52-week plan gets expensive towards the end,
       q: 'Does the calculator include interest?',
       a: 'No. It adds up your deposits only. Interest or investment returns would add to the total.',
     },
+    {
+      q: 'How much is ₦10,000 saved every day for one year?',
+      a: '₦3,650,000 over 365 days.',
+    },
   ],
 }
 

@@ -50,6 +50,10 @@ Network coverage and speed in your area, night or social-media bundles, and whet
       q: 'Does the tool include current MTN, Airtel, Glo or 9mobile prices?',
       a: 'No. Prices change often, so you enter the plans yourself. That keeps the comparison accurate for the plans you can actually buy.',
     },
+    {
+      q: 'How do I compare data plans by cost per GB?',
+      a: 'Divide the price by the number of gigabytes, and compare the validity period too.',
+    },
   ],
 }
 

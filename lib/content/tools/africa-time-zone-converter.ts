@@ -60,6 +60,10 @@ Pick the city you are starting from, then the date and time. The table shows the
       q: 'Does the converter handle daylight saving?',
       a: 'Yes. It uses your device\'s time zone data, so it applies the correct offset for the date you pick in places like Cairo, London and New York.',
     },
+    {
+      q: 'What is the time difference between Nairobi and Lagos?',
+      a: 'Nairobi is UTC+3 and Lagos is UTC+1, so Nairobi is two hours ahead.',
+    },
   ],
 }
 

@@ -73,6 +73,10 @@ By default the calculator applies PAYE to your gross pay and does not deduct NAP
       q: 'Does NAPSA reduce my taxable income?',
       a: 'The calculator treats NAPSA as not deductible by default, in line with the guidance we checked, and offers a switch to test the alternative. Confirm the treatment with your payroll provider or ZRA.',
     },
+    {
+      q: 'What percentage does NAPSA deduct from salary?',
+      a: 'The employee pays 5% and the employer adds 5%, up to a monthly ceiling.',
+    },
   ],
 }
 

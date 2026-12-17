@@ -59,6 +59,10 @@ This tool offers a calculation, not a ruling. Mahr can be a larger amount than a
       q: 'Is this calculator a religious ruling?',
       a: 'No. It is a calculation aid. For a ruling on your situation, ask a qualified scholar.',
     },
+    {
+      q: 'How much is sadaki in naira today?',
+      a: 'Minimum mahr is commonly expressed as a weight of gold or silver, so its naira value moves with market prices. Confirm the standard your scholar follows.',
+    },
   ],
 }
 

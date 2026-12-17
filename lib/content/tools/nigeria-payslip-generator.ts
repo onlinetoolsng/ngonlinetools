@@ -52,6 +52,10 @@ Gross pay is flagged if it falls below the ₦70,000 national minimum wage. Figu
       q: 'Can I use this payslip as an official record?',
       a: 'It is a convenient template and estimate. For official records, use the payslip issued by your employer or payroll provider.',
     },
+    {
+      q: 'What is on a payslip sample in Nigeria?',
+      a: 'Employer and employee names, pay period, earnings, deductions such as PAYE and pension, and net pay.',
+    },
   ],
 }
 
