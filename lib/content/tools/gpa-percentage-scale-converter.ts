@@ -49,6 +49,10 @@ To see the Nigerian degree class for a 5.0 CGPA, such as First Class from 4.50 a
       q: 'Is the conversion exact?',
       a: 'It is a proportional estimate. Real grade conversions often are not a straight line.',
     },
+    {
+      q: 'How does the 4 point grading system work?',
+      a: 'Letter grades are given points up to 4.0. Your CGPA is total quality points divided by total credit units.',
+    },
   ],
 }
 

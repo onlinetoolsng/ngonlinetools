@@ -64,6 +64,10 @@ Enter your due date, and the start of your leave fills in with a typical date fo
       q: 'Is there paternity leave?',
       a: 'Kenya gives two weeks of paternity leave with full pay. Nigeria has no federal paternity leave entitlement, and Ghana does not currently provide one.',
     },
+    {
+      q: 'Does maternity leave include weekends in Kenya?',
+      a: "Kenya's law gives three months of maternity leave. It is generally counted as calendar months, so weekends fall within it.",
+    },
   ],
 }
 

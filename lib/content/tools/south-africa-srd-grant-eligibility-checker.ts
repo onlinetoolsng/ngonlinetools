@@ -66,6 +66,10 @@ The government has said the grant may be replaced by a different income-support 
       q: 'Will the SRD grant continue after March 2027?',
       a: 'It is funded until 31 March 2027. The government has said it may be replaced by another arrangement, but no final design has been published.',
     },
+    {
+      q: 'Is the R350 grant the same as the SRD grant?',
+      a: 'Yes. R350 is the old amount and popular name of the Social Relief of Distress grant. Check SASSA for the current amount and payment dates.',
+    },
   ],
 }
 

@@ -75,6 +75,10 @@ The DMO circular states that the bonds qualify as government securities for tax 
       q: 'Can I sell an FGN Savings Bond before maturity?',
       a: 'Check the offer circular and your stockbroker for how and at what price the bonds can be sold before maturity.',
     },
+    {
+      q: 'What is an FGN savings bond?',
+      a: 'It is a Federal Government bond for retail investors that pays interest quarterly.',
+    },
   ],
 }
 

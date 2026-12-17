@@ -60,6 +60,10 @@ You can often register below the threshold, for example to recover VAT on purcha
       q: 'Do foreign digital sellers need to register for VAT?',
       a: 'Often yes, regardless of the local threshold. These countries have specific rules for non-resident suppliers of digital services.',
     },
+    {
+      q: 'How do I get a VAT certificate in Nigeria?',
+      a: 'Register for tax with your business documents and TIN through the Nigeria Revenue Service, formerly FIRS, then request evidence of VAT registration.',
+    },
   ],
 }
 

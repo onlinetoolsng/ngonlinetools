@@ -57,6 +57,10 @@ Tax treatment and any fees depend on your bank or broker and on current rules. T
       q: 'Is T-bill interest taxed?',
       a: 'Check current rules and ask your bank or broker. The calculator has an optional tax field if you want to test a rate.',
     },
+    {
+      q: 'How do treasury bills work in Nigeria?',
+      a: 'You buy a bill at a discount and receive the face value at maturity. Rates change at each auction.',
+    },
   ],
 }
 
